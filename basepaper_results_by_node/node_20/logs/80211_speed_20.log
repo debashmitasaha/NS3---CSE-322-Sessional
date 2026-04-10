@@ -1,0 +1,20 @@
+[DEBUG RecvRequest] Node 4 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=15.0791  A(RTT/hop)=14.4842ms  E(RTT/hop)=14.4842ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[DEBUG RecvRequest] Node 11 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=15.1332  A(RTT/hop)=25.5814ms  E(RTT/hop)=20.0328ms  mu(fixed2.5)=11.0972ms  |A-E|=5.54858ms  localStd=5.54858ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 5 is destination, calling SendReply, EnableWrmAttack=0
+[DEBUG RecvRequest] Node 6 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=17.1076  A(RTT/hop)=20.3678ms  E(RTT/hop)=20.1445ms  mu(fixed2.5)=9.0663ms  |A-E|=0.223306ms  localStd=4.53315ms  score=0/3  [normal]
+[AODV Node 0]  t=17.1105  A(RTT/hop)=21.8337ms  E(RTT/hop)=20.5668ms  mu(fixed2.5)=7.98676ms  |A-E|=1.26689ms  localStd=3.99338ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 12 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=18.1134  A(RTT/hop)=21.2234ms  E(RTT/hop)=20.6981ms  mu(fixed2.5)=7.16287ms  |A-E|=0.525319ms  localStd=3.58143ms  score=0/3  [normal]
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=20 Flows=6 PktPerSec=60 Speed=20 Mobility=ON Area=500x500m TxPower=20dBm
+Throughput: 338.664 Kbps
+Avg Delay : 14.221135 ms
+PDR       : 99.891363 %
+Drop Ratio: 0.018106 %
+Energy    : 331.262 J
+Detected  : no
+Command 'build/scratch/ns3.45-newWormhole_basepaper-default --EnableWormhole=true --AdaptiveMu=false --nNodes=20 --nFlows=6 --pktPerSec=60 --speed=20 --simTime=20 --mobility=true --coverageSide=500 --txPowerDbm=20 --enableFlowMonitor=true --enableEnergyModel=true --outputPrefix=basepaper_results_by_node/node_20/80211/raw/run_speed_20 --enableDebugArtifacts=false' died with <Signals.SIGSEGV: 11>.

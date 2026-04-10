@@ -1,0 +1,2 @@
+nNodes,nFlows,pktPerSec,speed,wormhole,throughput_kbps,avgDelay_ms,PDR_pct,dropRate_pct,energy_J,detected
+20,18,60,5,no,58.0096,3727.38,7.50182,23.6576,20.88,no

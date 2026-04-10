@@ -1,0 +1,27 @@
+[DEBUG RecvRequest] Node 3 is destination, calling SendReply, EnableWrmAttack=1
+[DEBUG SendReply] Node 3 EnableWrmAttack=true, scheduling RREP with delay 50ms
+[AODV Node 0]  t=15.1107  A(RTT/hop)=30.3572ms  E(RTT/hop)=30.3572ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[DEBUG RecvRequest] Node 6 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=16.0894  A(RTT/hop)=7.1764ms  E(RTT/hop)=18.7668ms  mu(fixed2.5)=23.1808ms  |A-E|=11.5904ms  localStd=11.5904ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 20 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=16.188  A(RTT/hop)=28.2926ms  E(RTT/hop)=21.9421ms  mu(fixed2.5)=20.9497ms  |A-E|=6.35054ms  localStd=10.4749ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 21 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=16.2383  A(RTT/hop)=49.3531ms  E(RTT/hop)=28.7948ms  mu(fixed2.5)=29.878ms  |A-E|=20.5583ms  localStd=14.939ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 7 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=16.2655  A(RTT/hop)=106.997ms  E(RTT/hop)=44.4353ms  mu(fixed2.5)=68.0306ms  |A-E|=62.562ms  localStd=34.0153ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 18 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=16.2962  A(RTT/hop)=126.533ms  E(RTT/hop)=58.1183ms  mu(fixed2.5)=87.1854ms  |A-E|=68.4149ms  localStd=45.7758ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 36 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=16.3626  A(RTT/hop)=185.953ms  E(RTT/hop)=76.3804ms  mu(fixed2.5)=120.497ms  |A-E|=109.572ms  localStd=56.2961ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 4 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=18.3094  A(RTT/hop)=4.67009ms  E(RTT/hop)=67.4166ms  mu(fixed2.5)=122.288ms  |A-E|=62.7465ms  localStd=62.6951ms  score=0/3  [normal]
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=40 Flows=6 PktPerSec=40 Speed=5 Mobility=ON Area=500x500m TxPower=20dBm
+Throughput: 228.69 Kbps
+Avg Delay : 20.735917 ms
+PDR       : 96.244715 %
+Drop Ratio: 0.099478 %
+Energy    : 661.165 J
+Detected  : no
+Command 'build/scratch/ns3.45-newWormhole_basepaper-default --EnableWormhole=true --AdaptiveMu=false --nNodes=40 --nFlows=6 --pktPerSec=40 --speed=5 --simTime=20 --mobility=true --coverageSide=500 --txPowerDbm=20 --enableFlowMonitor=true --enableEnergyModel=true --outputPrefix=basepaper_results_by_node/node_40/80211/raw/run_pktPerSec_40 --enableDebugArtifacts=false' died with <Signals.SIGSEGV: 11>.

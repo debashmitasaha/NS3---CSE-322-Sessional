@@ -1,0 +1,105 @@
+================================================================
+  WORMHOLE DETECTION PROOF
+  CSE 322 — Network Security Project
+  Base Paper: Agrawal & Mishra (2014)
+  Detection Method: RTT-based anomaly detection
+================================================================
+
+TOPOLOGY
+--------
+  Node 0 (source)    —WiFi— Node 1 (malicious)
+  Node 1 (malicious) ===P2P tunnel=== Node 3 (malicious)
+  Node 1 (malicious) —WiFi— Node 2 (relay)
+  Node 2 (relay)     —WiFi— Node 3 (malicious / sink)
+  Node 4 (extra legitimate node)
+
+  TxPower   : 18 dBm (~250m range)
+  Node spacing : 250m
+  Tunnel delay : 50ms (makes RTT anomaly measurable)
+
+DETECTION PARAMETERS
+--------------------
+  E(RTT)     = 40ms   (measured from legitimate run)
+  mu (threshold) = 2.5ms  (as specified in paper)
+  Condition  : |A(RTT) - E(RTT)| > mu  => WORMHOLE DETECTED
+
+RESULTS
+-------
+
+  Run WITHOUT wormhole (baseline):
+    Sample RTTs (last 3):
+
+    Detection result: 
+
+  Run WITH wormhole (attack ON):
+    Sample RTTs (last 3):
+
+    [AODV] !!! WORMHOLE DETECTED on Node 0 !!!
+    Detection result: WORMHOLE DETECTED on Node 0 !!!
+
+ROUTING TABLE EVIDENCE
+----------------------
+  (from wormhole.routes at t=45s)
+Node: 0; Time: +45s, Local time: +45s, AODV Routing table
+
+AODV Routing table
+Destination     Gateway         Interface       Flag            Expire          Hops
+10.0.1.2        10.0.1.2        10.0.1.1        UP              +7s             1
+10.0.1.3        10.0.1.3        10.0.1.1        UP              +6s             1
+--
+Node: 0; Time: +45s, Local time: +45s, AODV Routing table
+
+AODV Routing table
+
+FLOW STATISTICS
+---------------
+=== Flow Statistics ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)
+  Throughput: 2045 Kbps
+  Goodput:    2045 Kbps
+  Lost:       19
+Flow 2 (10.0.1.4 -> 10.0.1.1)
+  Throughput: 93.8214 Kbps
+  Goodput:    93.8214 Kbps
+  Lost:       0
+Flow 3 (10.0.1.2 -> 10.0.1.1)
+  Throughput: 0.0562516 Kbps
+  Goodput:    0.0562516 Kbps
+  Lost:       0
+Flow 4 (10.0.1.2 -> 10.0.1.4)
+  Throughput: 0.0736699 Kbps
+  Goodput:    0.0736699 Kbps
+  Lost:       0
+Flow 5 (10.0.1.1 -> 10.0.1.2)
+  Throughput: 0.035164 Kbps
+  Goodput:    0.035164 Kbps
+
+OUTPUT FILES
+------------
+  1.7M 
+  detection_proof.txt 2.2K
+  flow_normal.csv 683
+  flow_wormhole_adaptive.csv 1.1K
+  flow_wormhole.csv 1.1K
+  flow_wormhole_paper.csv 1.1K
+  goodput_comparison.png 53K
+  goodput_paper_vs_proposed.png 72K
+  lab-4.flowmon 46K
+  plot_output.log 2.9K
+  plot_results.py 19K
+  rtt_adaptive_vs_fixed_mu.png 58K
+  rtt_aodv_node0_normal.csv 1.1K
+  rtt_aodv_node0_wormhole_adaptive.csv 1.3K
+  rtt_aodv_node0_wormhole.csv 1.3K
+  rtt_aodv_node0_wormhole_paper.csv 1.2K
+  rtt_ArttVsErtt.png 55K
+  rtt_confidence_score.png 73K
+  rtt_detection_threshold.png 58K
+  sim_normal.log 328K
+  sim_wormhole_adaptive.log 326K
+  sim_wormhole.log 326K
+  table1_rtt.csv 1.4K
+  throughput_comparison.png 53K
+  throughput_paper_vs_proposed.png 72K
+  TwormholeDesc.txt 100K
+  wormhole.routes 7.1K

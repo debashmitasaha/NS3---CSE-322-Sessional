@@ -1,0 +1,6 @@
+param_name,param_value,throughput_kbps,delay_ms,pdr_pct,drop_pct,energy_j,detected
+nodes,20,41.2331,437.346,18.665,0,15.66,no
+nodes,40,50.2443,1494.1,22.7512,0,31.32,no
+nodes,60,0.887467,353.385,0.401855,0,46.98,no
+nodes,80,48.4693,1674.21,21.9474,0,62.64,no
+nodes,100,36.5227,26.5869,16.5379,0,78.3,no

@@ -1,0 +1,30 @@
+[DEBUG RecvRequest] Node 3 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=18.0974  A(RTT/hop)=6.94448ms  E(RTT/hop)=6.94448ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[AODV Node 0]  t=18.1276  A(RTT/hop)=5.38358ms  E(RTT/hop)=6.16403ms  mu(fixed2.5)=2.5ms  |A-E|=0.780449ms  localStd=0.780449ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 7 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=18.1307  A(RTT/hop)=16.6213ms  E(RTT/hop)=9.64977ms  mu(fixed2.5)=2.5ms  |A-E|=6.97148ms  localStd=4.9706ms  score=1/3  [rtt_anomaly]
+[AODV Node 0]  t=18.1366  A(RTT/hop)=1.5149ms  E(RTT/hop)=7.61605ms  mu(fixed2.5)=2.5ms  |A-E|=6.10116ms  localStd=5.56221ms  score=2/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 3 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=18.1711  A(RTT/hop)=2.11564ms  E(RTT/hop)=6.51597ms  mu(fixed2.5)=2.5ms  |A-E|=4.40033ms  localStd=5.43979ms  score=3/3  [YES_WORMHOLE]
+
+[AODV] !!! WORMHOLE DETECTED on Node 0 !!!
+  t=18.1711  A(RTT/hop)=2.11564ms  E(RTT/hop)=6.51597ms
+  RTT_std=5.43979ms  LocalStd=5.43979ms  mu=2.5ms
+  |A-E|=4.40033ms  > mu=2.5ms
+  HopAnomaly=no (measured=2 expected=0)
+  LikelyCongestion=no
+  ConfidenceScore=3 >= threshold=3
+  Wormhole confirmed on hop toward 10.0.1.4
+
+[DEBUG RecvRequest] Node 3 is destination, calling SendReply, EnableWrmAttack=0
+[DEBUG RecvRequest] Node 3 is destination, calling SendReply, EnableWrmAttack=0
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=20 Flows=6 PktPerSec=60 Speed=5 Mobility=OFF Area=250x250m TxPower=20dBm
+Throughput: 337.278 Kbps
+Avg Delay : 4.503300 ms
+PDR       : 99.271933 %
+Drop Ratio: 0.145613 %
+Energy    : 331.261 J
+Detected  : yes
+Command 'build/scratch/ns3.45-newWormhole_basepaper-default --EnableWormhole=false --AdaptiveMu=false --nNodes=20 --nFlows=6 --pktPerSec=60 --speed=5 --simTime=20 --mobility=false --coverageSide=250 --txPowerDbm=20 --enableFlowMonitor=true --enableEnergyModel=true --outputPrefix=basepaper_results_by_node/node_20/80211/raw/run_coverageSide_250_normal --enableDebugArtifacts=false' died with <Signals.SIGSEGV: 11>.

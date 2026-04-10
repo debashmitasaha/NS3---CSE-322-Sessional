@@ -1,0 +1,9 @@
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=40 Flows=6 PktPerSec=60 Speed=5 Mobility=ON Area=500x500m TxPower=20dBm
+Throughput: 245.35 Kbps
+Avg Delay : N/A (FlowMonitor disabled)
+PDR       : N/A (FlowMonitor disabled)
+Drop Ratio: N/A (FlowMonitor disabled)
+Energy    : 0 J (disabled)
+Detected  : no

@@ -1,0 +1,12 @@
+[DEBUG RecvRequest] Node 4 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=15.0652  A(RTT/hop)=7.49834ms  E(RTT/hop)=7.49834ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=20 Flows=6 PktPerSec=60 Speed=15 Mobility=ON Area=500x500m TxPower=20dBm
+Throughput: 336.919 Kbps
+Avg Delay : 3.985962 ms
+PDR       : 99.963072 %
+Drop Ratio: 0.000000 %
+Energy    : 331.074 J
+Detected  : no
+Command 'build/scratch/ns3.45-newWormhole_basepaper-default --EnableWormhole=false --AdaptiveMu=false --nNodes=20 --nFlows=6 --pktPerSec=60 --speed=15 --simTime=20 --mobility=true --coverageSide=500 --txPowerDbm=20 --enableFlowMonitor=true --enableEnergyModel=true --outputPrefix=basepaper_results_by_node/node_20/80211/raw/run_speed_15_normal --enableDebugArtifacts=false' died with <Signals.SIGSEGV: 11>.

@@ -1,0 +1,12 @@
+=== 802.15.4 Wormhole Simulation ===
+Nodes=20 Flows=6 PktPerSec=60 Speed=5m/s Mobility=OFF Area=250x250m Wormhole=ON
+[Setup] Wormhole P2P tunnel installed between Node 1 and Node 19
+
+=== 802.15.4 Simulation Results ===
+Nodes=20 Flows=6 PktPerSec=60 Speed=5m/s
+Throughput   : 59.136 Kbps
+Avg Delay    : 3777.28 ms
+PDR          : 22.9394 %
+Packet Drop  : 14.1807 %
+Energy Used  : 20.88 J
+Wormhole     : not detected

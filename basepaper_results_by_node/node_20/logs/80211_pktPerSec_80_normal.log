@@ -1,0 +1,32 @@
+[DEBUG RecvRequest] Node 3 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=6.08115  A(RTT/hop)=15.5682ms  E(RTT/hop)=15.5682ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[DEBUG RecvRequest] Node 6 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=8.08755  A(RTT/hop)=6.26673ms  E(RTT/hop)=10.9175ms  mu(fixed2.5)=2.5ms  |A-E|=4.65074ms  localStd=4.65074ms  score=1/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 17 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=8.13239  A(RTT/hop)=9.04215ms  E(RTT/hop)=10.2924ms  mu(fixed2.5)=2.5ms  |A-E|=1.25022ms  localStd=3.89886ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 5 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=16.1493  A(RTT/hop)=5.91878ms  E(RTT/hop)=9.19897ms  mu(fixed2.5)=2.5ms  |A-E|=3.28019ms  localStd=3.87136ms  score=1/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 9 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=16.2328  A(RTT/hop)=28.1232ms  E(RTT/hop)=12.9838ms  mu(fixed2.5)=2.5ms  |A-E|=15.1394ms  localStd=8.32407ms  score=2/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 6 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=17.1671  A(RTT/hop)=8.52675ms  E(RTT/hop)=12.241ms  mu(fixed2.5)=2.5ms  |A-E|=3.71422ms  localStd=8.36326ms  score=3/3  [YES_WORMHOLE]
+
+[AODV] !!! WORMHOLE DETECTED on Node 0 !!!
+  t=17.1671  A(RTT/hop)=8.52675ms  E(RTT/hop)=12.241ms
+  RTT_std=7.77823ms  LocalStd=8.36326ms  mu=2.5ms
+  |A-E|=3.71422ms  > mu=2.5ms
+  HopAnomaly=no (measured=2 expected=0)
+  LikelyCongestion=no
+  ConfidenceScore=3 >= threshold=3
+  Wormhole confirmed on hop toward 10.0.1.7
+
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=20 Flows=6 PktPerSec=80 Speed=5 Mobility=ON Area=500x500m TxPower=20dBm
+Throughput: 440.85 Kbps
+Avg Delay : 5.806060 ms
+PDR       : 97.375935 %
+Drop Ratio: 2.392930 %
+Energy    : 332.06 J
+Detected  : yes
+Command 'build/scratch/ns3.45-newWormhole_basepaper-default --EnableWormhole=false --AdaptiveMu=false --nNodes=20 --nFlows=6 --pktPerSec=80 --speed=5 --simTime=20 --mobility=true --coverageSide=500 --txPowerDbm=20 --enableFlowMonitor=true --enableEnergyModel=true --outputPrefix=basepaper_results_by_node/node_20/80211/raw/run_pktPerSec_80_normal --enableDebugArtifacts=false' died with <Signals.SIGSEGV: 11>.

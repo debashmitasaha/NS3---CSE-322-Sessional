@@ -1,0 +1,53 @@
+
+===============================================================================================
+TABLE 1 — Per-Hop RTT Estimation  (Agrawal & Mishra 2014 + Proposed Modifications)
+===============================================================================================
+Metric                                             Normal Run       Wormhole Run
+-----------------------------------------------------------------------------------------------
+Simulation time (s)                                   57.0126            81.0098
+Full RTT A(RTT) ms                                     12.325              6.252
+Hop count                                                   1                  2
+A(RTT per hop) ms  [measured]                         12.3247             3.1261
+-----------------------------------------------------------------------------------------------
+TT (transmission time) ms                             0.01745            0.01745
+PT (processing time) ms  [calibrated]                  5.6254             5.1069
+PD (propagation delay) ms                            0.000833           0.000833
+E(RTT/hop) = (TT+PT+PD)×2 ms                          11.2875            10.2503
+-----------------------------------------------------------------------------------------------
+RTT_std ms  [moving std of A(RTT)]                     1.0372             2.2067
+mu ms  [adaptive=K*std / fixed=2.5]                    2.5000             5.3957
+|A - E| ms                                             1.0372             7.1242
+Confidence score / threshold                              0/3                3/3
+Wormhole detected?                                         no              YES ✓
+===============================================================================================
+
+Table 1 saved to: table1_rtt.csv
+Figure 3 saved to: rtt_ArttVsErtt.png
+Figure 4 saved to: rtt_detection_threshold.png
+Figure 5 saved to: rtt_confidence_score.png
+Figure 5b saved to: rtt_adaptive_vs_fixed_mu.png
+Figure 2c saved to: throughput_paper_vs_proposed.png
+Figure 2d saved to: goodput_paper_vs_proposed.png
+Figure 2a saved to: throughput_comparison.png
+Figure 2b saved to: goodput_comparison.png
+
+============================================================
+SUMMARY
+============================================================
+Normal  A(RTT/hop) = 12.3247 ms  (1 hops)
+Wormhole A(RTT/hop)= 3.1261 ms  (2 hops)
+E(RTT/hop)          = 10.2503 ms
+mu (paper fixed)    = 2.5000 ms
+mu (adaptive K*std) = 5.3957 ms
+|A-E|               = 7.1242 ms
+Confidence score    = 3 / 3
+Detected            = YES ✓
+
+Flow 1 Avg Delay — Normal: 1ms  Wormhole: 1ms
+
+Output files:
+  table1_rtt.csv, rtt_ArttVsErtt.png, rtt_detection_threshold.png
+  rtt_confidence_score.png (Figure 5 — new)
+  rtt_adaptive_vs_fixed_mu.png (Figure 5b — comparison)
+  throughput_comparison.png, goodput_comparison.png
+  throughput_paper_vs_proposed.png, goodput_paper_vs_proposed.png

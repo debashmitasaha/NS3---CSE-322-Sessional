@@ -1,0 +1,10 @@
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=20 Flows=18 PktPerSec=60 Speed=5 Mobility=ON Area=500x500m TxPower=20dBm
+Throughput: 1002.46 Kbps
+Avg Delay : 18.805664 ms
+PDR       : 99.276974 %
+Drop Ratio: 0.716846 %
+Energy    : 336.582 J
+Detected  : yes
+Command 'build/scratch/ns3.45-newWormhole_basepaper-default --EnableWormhole=true --AdaptiveMu=false --nNodes=20 --nFlows=18 --pktPerSec=60 --speed=5 --simTime=20 --mobility=true --coverageSide=500 --txPowerDbm=20 --enableFlowMonitor=true --enableEnergyModel=true --outputPrefix=basepaper_results_by_node/node_20/80211/raw/run_flows_18_wormhole --enableDebugArtifacts=false' died with <Signals.SIGSEGV: 11>.

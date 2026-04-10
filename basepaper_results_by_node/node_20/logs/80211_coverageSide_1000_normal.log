@@ -1,0 +1,21 @@
+[AODV Node 0]  t=5.02654  A(RTT/hop)=4.9345ms  E(RTT/hop)=4.9345ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[AODV Node 0]  t=5.28748  A(RTT/hop)=10.2696ms  E(RTT/hop)=7.60203ms  mu(fixed2.5)=2.5ms  |A-E|=2.66753ms  localStd=2.66753ms  score=1/3  [rtt_anomaly]
+[AODV Node 0]  t=5.68633  A(RTT/hop)=7.41649ms  E(RTT/hop)=7.54018ms  mu(fixed2.5)=2.5ms  |A-E|=0.123692ms  localStd=2.17978ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 16 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 13]  t=6.33486  A(RTT/hop)=9.08845ms  E(RTT/hop)=9.08845ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[DEBUG RecvRequest] Node 11 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 13]  t=6.35832  A(RTT/hop)=3.16219ms  E(RTT/hop)=6.12532ms  mu(fixed2.5)=2.5ms  |A-E|=2.96313ms  localStd=2.96313ms  score=1/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 15 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 19]  t=6.37722  A(RTT/hop)=8.64714ms  E(RTT/hop)=8.64714ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[DEBUG RecvRequest] Node 5 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=7.37584  A(RTT/hop)=12.9043ms  E(RTT/hop)=8.88122ms  mu(fixed2.5)=2.5ms  |A-E|=4.02312ms  localStd=2.99312ms  score=1/3  [rtt_anomaly]
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=20 Flows=6 PktPerSec=60 Speed=5 Mobility=OFF Area=1000x1000m TxPower=20dBm
+Throughput: 333.715 Kbps
+Avg Delay : 24.284436 ms
+PDR       : 98.012534 %
+Drop Ratio: 1.987466 %
+Energy    : 331.083 J
+Detected  : no
+Command 'build/scratch/ns3.45-newWormhole_basepaper-default --EnableWormhole=false --AdaptiveMu=false --nNodes=20 --nFlows=6 --pktPerSec=60 --speed=5 --simTime=20 --mobility=false --coverageSide=1000 --txPowerDbm=20 --enableFlowMonitor=true --enableEnergyModel=true --outputPrefix=basepaper_results_by_node/node_20/80211/raw/run_coverageSide_1000_normal --enableDebugArtifacts=false' died with <Signals.SIGSEGV: 11>.

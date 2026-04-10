@@ -1,0 +1,32 @@
+[DEBUG RecvRequest] Node 6 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=12.0977  A(RTT/hop)=23.8294ms  E(RTT/hop)=23.8294ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[AODV Node 0]  t=12.1057  A(RTT/hop)=2.86682ms  E(RTT/hop)=13.3481ms  mu(fixed2.5)=2.5ms  |A-E|=10.4813ms  localStd=10.4813ms  score=1/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 6 is destination, calling SendReply, EnableWrmAttack=0
+[DEBUG RecvRequest] Node 5 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=13.0492  A(RTT/hop)=3.77175ms  E(RTT/hop)=10.156ms  mu(fixed2.5)=2.5ms  |A-E|=6.38424ms  localStd=9.67562ms  score=2/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 2 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=13.1624  A(RTT/hop)=22.8901ms  E(RTT/hop)=13.3395ms  mu(fixed2.5)=2.5ms  |A-E|=9.55055ms  localStd=10.0308ms  score=3/3  [YES_WORMHOLE]
+
+[AODV] !!! WORMHOLE DETECTED on Node 0 !!!
+  t=13.1624  A(RTT/hop)=22.8901ms  E(RTT/hop)=13.3395ms
+  RTT_std=10.0308ms  LocalStd=10.0308ms  mu=2.5ms
+  |A-E|=9.55055ms  > mu=2.5ms
+  HopAnomaly=no (measured=2 expected=0)
+  LikelyCongestion=no
+  ConfidenceScore=3 >= threshold=3
+  Wormhole confirmed on hop toward 10.0.1.3
+
+[DEBUG RecvRequest] Node 4 is destination, calling SendReply, EnableWrmAttack=0
+[DEBUG RecvRequest] Node 3 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=14.096  A(RTT/hop)=18.8301ms  E(RTT/hop)=14.4376ms  mu(fixed2.5)=2.5ms  |A-E|=4.39243ms  localStd=9.23674ms  score=4/3  [rtt_anomaly]
+[AODV Node 0]  t=14.1122  A(RTT/hop)=53.8679ms  E(RTT/hop)=21.0093ms  mu(fixed2.5)=2.5ms  |A-E|=32.8586ms  localStd=18.5077ms  score=5/3  [rtt_anomaly]
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=20 Flows=6 PktPerSec=120 Speed=5 Mobility=ON Area=500x500m TxPower=20dBm
+Throughput: 667.808 Kbps
+Avg Delay : 8.362347 ms
+PDR       : 98.755035 %
+Drop Ratio: 0.036617 %
+Energy    : 334.147 J
+Detected  : yes
+Command 'build/scratch/ns3.45-newWormhole_basepaper-default --EnableWormhole=false --AdaptiveMu=false --nNodes=20 --nFlows=6 --pktPerSec=120 --speed=5 --simTime=20 --mobility=true --coverageSide=500 --txPowerDbm=20 --enableFlowMonitor=true --enableEnergyModel=true --outputPrefix=basepaper_results_by_node/node_20/80211/raw/run_pktPerSec_120_normal --enableDebugArtifacts=false' died with <Signals.SIGSEGV: 11>.

@@ -1,0 +1,2 @@
+SimTime_s,RTT_ms,E_RTT_ms,RTT_Std_ms,LocalStd_ms,Mu_ms,Diff_ms,ConfidenceScore,Threshold,Detected
+15.5434,5543,5543,0,0,2.5,0,0,3,calibrating

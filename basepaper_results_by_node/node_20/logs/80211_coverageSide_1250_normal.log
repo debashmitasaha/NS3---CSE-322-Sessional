@@ -1,0 +1,19 @@
+[AODV Node 0]  t=5.0252  A(RTT/hop)=4.26609ms  E(RTT/hop)=4.26609ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[AODV Node 0]  t=5.2896  A(RTT/hop)=8.23329ms  E(RTT/hop)=6.24969ms  mu(fixed2.5)=2.5ms  |A-E|=1.9836ms  localStd=1.9836ms  score=0/3  [normal]
+[AODV Node 0]  t=5.71  A(RTT/hop)=10.6676ms  E(RTT/hop)=7.72233ms  mu(fixed2.5)=2.5ms  |A-E|=2.94528ms  localStd=2.63827ms  score=1/3  [rtt_anomaly]
+[AODV Node 0]  t=6.50644  A(RTT/hop)=7.95087ms  E(RTT/hop)=7.77947ms  mu(fixed2.5)=2.5ms  |A-E|=0.171408ms  localStd=2.28695ms  score=0/3  [normal]
+[AODV Node 0]  t=6.52174  A(RTT/hop)=27.5289ms  E(RTT/hop)=11.7294ms  mu(fixed2.5)=2.5ms  |A-E|=15.7996ms  localStd=8.16031ms  score=1/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 18 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=6.54825  A(RTT/hop)=13.2526ms  E(RTT/hop)=11.9832ms  mu(fixed2.5)=2.5ms  |A-E|=1.26941ms  localStd=7.2584ms  score=0/3  [normal]
+[AODV Node 0]  t=7.57421  A(RTT/hop)=4.83514ms  E(RTT/hop)=10.9621ms  mu(fixed2.5)=2.5ms  |A-E|=6.12694ms  localStd=7.85665ms  score=1/3  [rtt_anomaly]
+[AODV Node 0]  t=8.49633  A(RTT/hop)=5.26013ms  E(RTT/hop)=10.2493ms  mu(fixed2.5)=2.5ms  |A-E|=4.9892ms  localStd=8.43324ms  score=2/3  [rtt_anomaly]
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=20 Flows=6 PktPerSec=60 Speed=5 Mobility=OFF Area=1250x1250m TxPower=20dBm
+Throughput: 322.258 Kbps
+Avg Delay : 25.469361 ms
+PDR       : 94.813759 %
+Drop Ratio: 5.186241 %
+Energy    : 332.604 J
+Detected  : no
+Command 'build/scratch/ns3.45-newWormhole_basepaper-default --EnableWormhole=false --AdaptiveMu=false --nNodes=20 --nFlows=6 --pktPerSec=60 --speed=5 --simTime=20 --mobility=false --coverageSide=1250 --txPowerDbm=20 --enableFlowMonitor=true --enableEnergyModel=true --outputPrefix=basepaper_results_by_node/node_20/80211/raw/run_coverageSide_1250_normal --enableDebugArtifacts=false' died with <Signals.SIGSEGV: 11>.

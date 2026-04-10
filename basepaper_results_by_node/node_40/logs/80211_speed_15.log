@@ -1,0 +1,79 @@
+[DEBUG RecvRequest] Node 4 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=17.0892  A(RTT/hop)=19.5118ms  E(RTT/hop)=19.5118ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[DEBUG RecvRequest] Node 39 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=17.1225  A(RTT/hop)=16.6481ms  E(RTT/hop)=18.08ms  mu(fixed2.5)=2.86367ms  |A-E|=1.43183ms  localStd=1.43183ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 2 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=17.1772  A(RTT/hop)=21.8565ms  E(RTT/hop)=19.3388ms  mu(fixed2.5)=4.25965ms  |A-E|=2.51769ms  localStd=2.12982ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 13 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=17.3202  A(RTT/hop)=24.1921ms  E(RTT/hop)=20.5522ms  mu(fixed2.5)=5.59234ms  |A-E|=3.63997ms  localStd=2.79617ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 13 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 18]  t=18.1084  A(RTT/hop)=22.8145ms  E(RTT/hop)=22.8145ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[DEBUG RecvRequest] Node 6 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=18.1598  A(RTT/hop)=21.4409ms  E(RTT/hop)=20.7299ms  mu(fixed2.5)=5.05223ms  |A-E|=0.711017ms  localStd=2.52611ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 21 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=18.278  A(RTT/hop)=37.8958ms  E(RTT/hop)=23.5909ms  mu(fixed2.5)=13.6006ms  |A-E|=14.3049ms  localStd=7.1763ms  score=1/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 24 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=18.3334  A(RTT/hop)=30.5503ms  E(RTT/hop)=24.5851ms  mu(fixed2.5)=13.5008ms  |A-E|=5.96522ms  localStd=6.26724ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 14 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 7]  t=18.368  A(RTT/hop)=17.6277ms  E(RTT/hop)=17.6277ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[DEBUG RecvRequest] Node 19 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 7]  t=18.3963  A(RTT/hop)=19.3558ms  E(RTT/hop)=18.4917ms  mu(fixed2.5)=2.5ms  |A-E|=0.864059ms  localStd=0.864059ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 8 is destination, calling SendReply, EnableWrmAttack=0
+[DEBUG RecvRequest] Node 30 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=18.4617  A(RTT/hop)=104.729ms  E(RTT/hop)=34.6031ms  mu(fixed2.5)=54.4938ms  |A-E|=70.126ms  localStd=31.007ms  score=1/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 2 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 21]  t=18.5039  A(RTT/hop)=22.1068ms  E(RTT/hop)=22.1068ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[AODV Node 7]  t=18.5265  A(RTT/hop)=76.3384ms  E(RTT/hop)=37.774ms  mu(fixed2.5)=54.5566ms  |A-E|=38.5644ms  localStd=27.2783ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 6 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 7]  t=19.1897  A(RTT/hop)=20.2463ms  E(RTT/hop)=33.392ms  mu(fixed2.5)=49.6259ms  |A-E|=13.1457ms  localStd=24.8129ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 12 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 7]  t=19.238  A(RTT/hop)=27.1225ms  E(RTT/hop)=32.1381ms  mu(fixed2.5)=44.6692ms  |A-E|=5.01567ms  localStd=22.3346ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 22 is destination, calling SendReply, EnableWrmAttack=0
+[DEBUG RecvRequest] Node 6 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 4]  t=19.2857  A(RTT/hop)=14.839ms  E(RTT/hop)=14.839ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[AODV Node 31]  t=19.3162  A(RTT/hop)=45.8465ms  E(RTT/hop)=45.8465ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[DEBUG RecvRequest] Node 11 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=19.3506  A(RTT/hop)=8.52433ms  E(RTT/hop)=31.7054ms  mu(fixed2.5)=53.9287ms  |A-E|=23.1811ms  localStd=33.5164ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 5 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 4]  t=19.3938  A(RTT/hop)=44.865ms  E(RTT/hop)=29.852ms  mu(fixed2.5)=30.0259ms  |A-E|=15.013ms  localStd=15.013ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 8 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 4]  t=19.3957  A(RTT/hop)=99.5996ms  E(RTT/hop)=53.1012ms  mu(fixed2.5)=70.1801ms  |A-E|=46.4984ms  localStd=35.09ms  score=0/3  [normal]
+[AODV Node 0]  t=19.4009  A(RTT/hop)=201.636ms  E(RTT/hop)=48.6985ms  mu(fixed2.5)=114.074ms  |A-E|=152.937ms  localStd=70.2539ms  score=1/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 2 is destination, calling SendReply, EnableWrmAttack=0
+[DEBUG RecvRequest] Node 19 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 4]  t=19.464  A(RTT/hop)=21.8955ms  E(RTT/hop)=45.2998ms  mu(fixed2.5)=66.5152ms  |A-E|=23.4043ms  localStd=33.2576ms  score=0/3  [normal]
+[AODV Node 4]  t=19.468  A(RTT/hop)=12.3395ms  E(RTT/hop)=38.7077ms  mu(fixed2.5)=65.0746ms  |A-E|=26.3683ms  localStd=32.5373ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 19 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 31]  t=19.474  A(RTT/hop)=15.4208ms  E(RTT/hop)=30.6337ms  mu(fixed2.5)=30.4256ms  |A-E|=15.2128ms  localStd=15.2128ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 30 is destination, calling SendReply, EnableWrmAttack=0
+[DEBUG RecvRequest] Node 33 is destination, calling SendReply, EnableWrmAttack=0
+[DEBUG RecvRequest] Node 31 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 17]  t=19.5839  A(RTT/hop)=62.0853ms  E(RTT/hop)=62.0853ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[AODV Node 7]  t=19.5875  A(RTT/hop)=87.9741ms  E(RTT/hop)=41.4441ms  mu(fixed2.5)=58.2651ms  |A-E|=46.53ms  localStd=29.7037ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 3 is destination, calling SendReply, EnableWrmAttack=1
+[DEBUG SendReply] Node 3 EnableWrmAttack=true, scheduling RREP with delay 50ms
+[AODV Node 0]  t=19.6206  A(RTT/hop)=193.499ms  E(RTT/hop)=66.0972ms  mu(fixed2.5)=140.884ms  |A-E|=127.402ms  localStd=79.9776ms  score=0/3  [normal]
+[AODV Node 7]  t=19.6352  A(RTT/hop)=200.403ms  E(RTT/hop)=64.1526ms  mu(fixed2.5)=123.637ms  |A-E|=136.251ms  localStd=64.6704ms  score=1/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 5 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 7]  t=19.6777  A(RTT/hop)=44.1729ms  E(RTT/hop)=61.6551ms  mu(fixed2.5)=116.404ms  |A-E|=17.4822ms  localStd=66.5283ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 32 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=19.7029  A(RTT/hop)=392.85ms  E(RTT/hop)=103.717ms  mu(fixed2.5)=236.466ms  |A-E|=289.133ms  localStd=127.299ms  score=1/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 38 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=19.7107  A(RTT/hop)=397.308ms  E(RTT/hop)=141.263ms  mu(fixed2.5)=286.488ms  |A-E|=256.046ms  localStd=145.132ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 2 is destination, calling SendReply, EnableWrmAttack=0
+[DEBUG RecvRequest] Node 2 is destination, calling SendReply, EnableWrmAttack=0
+[DEBUG RecvRequest] Node 2 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 32]  t=19.7818  A(RTT/hop)=40.1317ms  E(RTT/hop)=40.1317ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[AODV Node 20]  t=19.8119  A(RTT/hop)=55.4688ms  E(RTT/hop)=55.4688ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[DEBUG RecvRequest] Node 26 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=19.8514  A(RTT/hop)=500.751ms  E(RTT/hop)=188.919ms  mu(fixed2.5)=345.256ms  |A-E|=311.833ms  localStd=120.405ms  score=0/3  [normal]
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=40 Flows=6 PktPerSec=60 Speed=15 Mobility=ON Area=500x500m TxPower=20dBm
+Throughput: 334.234 Kbps
+Avg Delay : 37.430311 ms
+PDR       : 94.356584 %
+Drop Ratio: 0.332945 %
+Energy    : 664.691 J
+Detected  : no
+Command 'build/scratch/ns3.45-newWormhole_basepaper-default --EnableWormhole=true --AdaptiveMu=false --nNodes=40 --nFlows=6 --pktPerSec=60 --speed=15 --simTime=20 --mobility=true --coverageSide=500 --txPowerDbm=20 --enableFlowMonitor=true --enableEnergyModel=true --outputPrefix=basepaper_results_by_node/node_40/80211/raw/run_speed_15 --enableDebugArtifacts=false' died with <Signals.SIGSEGV: 11>.

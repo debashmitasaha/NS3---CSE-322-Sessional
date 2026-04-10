@@ -1,0 +1,1415 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineSystem.cmake:233 (message)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      The system is: Linux - 6.17.0-14-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/3.28.3/CompilerIdCXX/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/3.28.3/CompilerIdC/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-VOrXtP"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-VOrXtP"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-VOrXtP'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c0112/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c0112.dir/build.make CMakeFiles/cmTC_c0112.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-VOrXtP'
+        Building CXX object CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c0112.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c0112.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccWQXZuF.s
+        GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/13"
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/include/c++/13
+         /usr/include/x86_64-linux-gnu/c++/13
+         /usr/include/c++/13/backward
+         /usr/lib/gcc/x86_64-linux-gnu/13/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: c81c05345ce537099dafd5580045814a
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c0112.dir/'
+         as -v --64 -o CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccWQXZuF.s
+        GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_c0112
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c0112.dir/link.txt --verbose=1
+        /usr/bin/c++  -v CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_c0112 
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c0112' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c0112.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccC1jpzG.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_c0112 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c0112' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c0112.'
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-VOrXtP'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/include/c++/13]
+          add: [/usr/include/x86_64-linux-gnu/c++/13]
+          add: [/usr/include/c++/13/backward]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/include/c++/13] ==> [/usr/include/c++/13]
+        collapse include dir [/usr/include/x86_64-linux-gnu/c++/13] ==> [/usr/include/x86_64-linux-gnu/c++/13]
+        collapse include dir [/usr/include/c++/13/backward] ==> [/usr/include/c++/13/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/13/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/13;/usr/include/x86_64-linux-gnu/c++/13;/usr/include/c++/13/backward;/usr/lib/gcc/x86_64-linux-gnu/13/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-VOrXtP']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c0112/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_c0112.dir/build.make CMakeFiles/cmTC_c0112.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-VOrXtP']
+        ignore line: [Building CXX object CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c0112.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c0112.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccWQXZuF.s]
+        ignore line: [GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/13"]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/include/c++/13]
+        ignore line: [ /usr/include/x86_64-linux-gnu/c++/13]
+        ignore line: [ /usr/include/c++/13/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/13/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: c81c05345ce537099dafd5580045814a]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c0112.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccWQXZuF.s]
+        ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_c0112]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c0112.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/c++  -v CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_c0112 ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c0112' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c0112.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccC1jpzG.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_c0112 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccC1jpzG.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_c0112] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
+          arg [CMakeFiles/cmTC_c0112.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13] ==> [/usr/lib/gcc/x86_64-linux-gnu/13]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/13;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sItx9M"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sItx9M"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sItx9M'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7734e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7734e.dir/build.make CMakeFiles/cmTC_7734e.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sItx9M'
+        Building C object CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7734e.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_7734e.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccU1vjhi.s
+        GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-linux-gnu/13/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 38987c28e967c64056a6454abdef726e
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7734e.dir/'
+         as -v --64 -o CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o /tmp/ccU1vjhi.s
+        GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_7734e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7734e.dir/link.txt --verbose=1
+        /usr/bin/cc  -v CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o -o cmTC_7734e 
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7734e' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_7734e.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccrXhooB.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_7734e /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7734e' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_7734e.'
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sItx9M'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:127 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/13/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/13/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-linux-gnu/13/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerABI.cmake:159 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        ignore line: [Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sItx9M']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7734e/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_7734e.dir/build.make CMakeFiles/cmTC_7734e.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sItx9M']
+        ignore line: [Building C object CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7734e.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_7734e.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccU1vjhi.s]
+        ignore line: [GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/13/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/13/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 38987c28e967c64056a6454abdef726e]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7734e.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o /tmp/ccU1vjhi.s]
+        ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_7734e]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7734e.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/cc  -v CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o -o cmTC_7734e ]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 13.3.0-6ubuntu2~24.04' --with-bugurl=file:///usr/share/doc/gcc-13/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 --prefix=/usr --with-gcc-major-version-only --program-suffix=-13 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-13-fG75Ri/gcc-13-13.3.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7734e' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_7734e.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccrXhooB.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_7734e /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccrXhooB.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_7734e] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
+          arg [CMakeFiles/cmTC_7734e.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13] ==> [/usr/lib/gcc/x86_64-linux-gnu/13]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> [/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/13;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "build-support/custom-modules/ns3-compiler-and-linker-support.cmake:57 (check_cxx_source_compiles)"
+      - "build-support/macros-and-definitions.cmake:44 (include)"
+      - "CMakeLists.txt:116 (include)"
+    checks:
+      - "Performing Test GCC_WORKING_PEDANTIC_SEMICOLON"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V5MXdL"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V5MXdL"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "GCC_WORKING_PEDANTIC_SEMICOLON"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V5MXdL'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a4ff1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a4ff1.dir/build.make CMakeFiles/cmTC_a4ff1.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V5MXdL'
+        Building CXX object CMakeFiles/cmTC_a4ff1.dir/src.cxx.o
+        /usr/bin/c++ -DGCC_WORKING_PEDANTIC_SEMICOLON  -Wall -Wpedantic -Werror -fPIE -o CMakeFiles/cmTC_a4ff1.dir/src.cxx.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V5MXdL/src.cxx
+        Linking CXX executable cmTC_a4ff1
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a4ff1.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wpedantic -Werror CMakeFiles/cmTC_a4ff1.dir/src.cxx.o -o cmTC_a4ff1 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V5MXdL'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "/usr/share/cmake-3.28/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "build-support/macros-and-definitions.cmake:626 (find_package)"
+      - "CMakeLists.txt:178 (process_options)"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-Vjh9zY"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-Vjh9zY"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-Vjh9zY'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3a46d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3a46d.dir/build.make CMakeFiles/cmTC_3a46d.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-Vjh9zY'
+        Building C object CMakeFiles/cmTC_3a46d.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -fPIE -o CMakeFiles/cmTC_3a46d.dir/src.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-Vjh9zY/src.c
+        Linking C executable cmTC_3a46d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3a46d.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_3a46d.dir/src.c.o -o cmTC_3a46d 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-Vjh9zY'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "build-support/macros-and-definitions.cmake:1076 (check_cxx_source_compiles)"
+      - "CMakeLists.txt:178 (process_options)"
+    checks:
+      - "Performing Test HAVE_UINT128_T"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-anWyY5"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-anWyY5"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_UINT128_T"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-anWyY5'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a6acd/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a6acd.dir/build.make CMakeFiles/cmTC_a6acd.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-anWyY5'
+        Building CXX object CMakeFiles/cmTC_a6acd.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_UINT128_T  -std=c++20 -fPIE -o CMakeFiles/cmTC_a6acd.dir/src.cxx.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-anWyY5/src.cxx
+        /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-anWyY5/src.cxx: In function ‘int main()’:
+        /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-anWyY5/src.cxx:4:18: error: ‘uint128_t’ was not declared in this scope; did you mean ‘uint8_t’?
+            4 |             if ((uint128_t *) 0) return 0;
+              |                  ^~~~~~~~~
+              |                  uint8_t
+        /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-anWyY5/src.cxx:4:29: error: expected primary-expression before ‘)’ token
+            4 |             if ((uint128_t *) 0) return 0;
+              |                             ^
+        /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-anWyY5/src.cxx:4:30: error: expected ‘)’ before numeric constant
+            4 |             if ((uint128_t *) 0) return 0;
+              |                ~             ^~
+              |                              )
+        /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-anWyY5/src.cxx:5:25: error: ‘uint128_t’ was not declared in this scope; did you mean ‘uint8_t’?
+            5 |             if (sizeof (uint128_t)) return 0;
+              |                         ^~~~~~~~~
+              |                         uint8_t
+        gmake[1]: *** [CMakeFiles/cmTC_a6acd.dir/build.make:78: CMakeFiles/cmTC_a6acd.dir/src.cxx.o] Error 1
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-anWyY5'
+        gmake: *** [Makefile:127: cmTC_a6acd/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "build-support/macros-and-definitions.cmake:1086 (check_cxx_source_compiles)"
+      - "CMakeLists.txt:178 (process_options)"
+    checks:
+      - "Performing Test HAVE___UINT128_T"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-p6GnbZ"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-p6GnbZ"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE___UINT128_T"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-p6GnbZ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6bd36/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6bd36.dir/build.make CMakeFiles/cmTC_6bd36.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-p6GnbZ'
+        Building CXX object CMakeFiles/cmTC_6bd36.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE___UINT128_T  -std=c++20 -fPIE -o CMakeFiles/cmTC_6bd36.dir/src.cxx.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-p6GnbZ/src.cxx
+        Linking CXX executable cmTC_6bd36
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6bd36.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_6bd36.dir/src.cxx.o -o cmTC_6bd36 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-p6GnbZ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "build-support/macros-and-definitions.cmake:1132 (check_include_file)"
+      - "CMakeLists.txt:178 (process_options)"
+    checks:
+      - "Looking for stdint.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-8tqxSI"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-8tqxSI"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-8tqxSI'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_aa40a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_aa40a.dir/build.make CMakeFiles/cmTC_aa40a.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-8tqxSI'
+        Building C object CMakeFiles/cmTC_aa40a.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_aa40a.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-8tqxSI/CheckIncludeFile.c
+        Linking C executable cmTC_aa40a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_aa40a.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_aa40a.dir/CheckIncludeFile.c.o -o cmTC_aa40a 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-8tqxSI'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "build-support/macros-and-definitions.cmake:1133 (check_include_file)"
+      - "CMakeLists.txt:178 (process_options)"
+    checks:
+      - "Looking for inttypes.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-9kQBqZ"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-9kQBqZ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_INTTYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-9kQBqZ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_71e7e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_71e7e.dir/build.make CMakeFiles/cmTC_71e7e.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-9kQBqZ'
+        Building C object CMakeFiles/cmTC_71e7e.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_71e7e.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-9kQBqZ/CheckIncludeFile.c
+        Linking C executable cmTC_71e7e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_71e7e.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_71e7e.dir/CheckIncludeFile.c.o -o cmTC_71e7e 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-9kQBqZ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "build-support/macros-and-definitions.cmake:1134 (check_include_file)"
+      - "CMakeLists.txt:178 (process_options)"
+    checks:
+      - "Looking for sys/types.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-avETsw"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-avETsw"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-avETsw'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_07133/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_07133.dir/build.make CMakeFiles/cmTC_07133.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-avETsw'
+        Building C object CMakeFiles/cmTC_07133.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_07133.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-avETsw/CheckIncludeFile.c
+        Linking C executable cmTC_07133
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_07133.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_07133.dir/CheckIncludeFile.c.o -o cmTC_07133 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-avETsw'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "build-support/macros-and-definitions.cmake:1135 (check_include_file)"
+      - "CMakeLists.txt:178 (process_options)"
+    checks:
+      - "Looking for sys/stat.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-ZZvvyI"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-ZZvvyI"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_STAT_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-ZZvvyI'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_be9e8/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_be9e8.dir/build.make CMakeFiles/cmTC_be9e8.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-ZZvvyI'
+        Building C object CMakeFiles/cmTC_be9e8.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_be9e8.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-ZZvvyI/CheckIncludeFile.c
+        Linking C executable cmTC_be9e8
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_be9e8.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_be9e8.dir/CheckIncludeFile.c.o -o cmTC_be9e8 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-ZZvvyI'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "build-support/macros-and-definitions.cmake:1136 (check_include_file)"
+      - "CMakeLists.txt:178 (process_options)"
+    checks:
+      - "Looking for dirent.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-G2IAj2"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-G2IAj2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_DIRENT_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-G2IAj2'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ed45c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ed45c.dir/build.make CMakeFiles/cmTC_ed45c.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-G2IAj2'
+        Building C object CMakeFiles/cmTC_ed45c.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_ed45c.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-G2IAj2/CheckIncludeFile.c
+        Linking C executable cmTC_ed45c
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ed45c.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_ed45c.dir/CheckIncludeFile.c.o -o cmTC_ed45c 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-G2IAj2'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "build-support/macros-and-definitions.cmake:1137 (check_include_file)"
+      - "CMakeLists.txt:178 (process_options)"
+    checks:
+      - "Looking for stdlib.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sPiwXt"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sPiwXt"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STDLIB_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sPiwXt'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_dd656/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_dd656.dir/build.make CMakeFiles/cmTC_dd656.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sPiwXt'
+        Building C object CMakeFiles/cmTC_dd656.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_dd656.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sPiwXt/CheckIncludeFile.c
+        Linking C executable cmTC_dd656
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dd656.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_dd656.dir/CheckIncludeFile.c.o -o cmTC_dd656 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-sPiwXt'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "build-support/macros-and-definitions.cmake:1138 (check_include_file)"
+      - "CMakeLists.txt:178 (process_options)"
+    checks:
+      - "Looking for signal.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-1GsfaL"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-1GsfaL"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SIGNAL_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-1GsfaL'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0846f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0846f.dir/build.make CMakeFiles/cmTC_0846f.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-1GsfaL'
+        Building C object CMakeFiles/cmTC_0846f.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_0846f.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-1GsfaL/CheckIncludeFile.c
+        Linking C executable cmTC_0846f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0846f.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_0846f.dir/CheckIncludeFile.c.o -o cmTC_0846f 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-1GsfaL'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "build-support/macros-and-definitions.cmake:1139 (check_include_file)"
+      - "CMakeLists.txt:178 (process_options)"
+    checks:
+      - "Looking for netpacket/packet.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-3vpYpl"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-3vpYpl"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_PACKETH"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-3vpYpl'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5fe70/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5fe70.dir/build.make CMakeFiles/cmTC_5fe70.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-3vpYpl'
+        Building C object CMakeFiles/cmTC_5fe70.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_5fe70.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-3vpYpl/CheckIncludeFile.c
+        Linking C executable cmTC_5fe70
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5fe70.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_5fe70.dir/CheckIncludeFile.c.o -o cmTC_5fe70 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-3vpYpl'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckFunctionExists.cmake:86 (try_compile)"
+      - "build-support/macros-and-definitions.cmake:1140 (check_function_exists)"
+      - "CMakeLists.txt:178 (process_options)"
+    checks:
+      - "Looking for getenv"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5RMAPw"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5RMAPw"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_GETENV"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5RMAPw'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c5b5f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c5b5f.dir/build.make CMakeFiles/cmTC_c5b5f.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5RMAPw'
+        Building C object CMakeFiles/cmTC_c5b5f.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=getenv -fPIE -o CMakeFiles/cmTC_c5b5f.dir/CheckFunctionExists.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5RMAPw/CheckFunctionExists.c
+        Linking C executable cmTC_c5b5f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c5b5f.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=getenv CMakeFiles/cmTC_c5b5f.dir/CheckFunctionExists.c.o -o cmTC_c5b5f 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5RMAPw'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFiles.cmake:132 (try_compile)"
+      - "contrib/uart-net-device/CMakeLists.txt:1 (check_include_files)"
+    checks:
+      - "Looking for include file boost/asio.hpp"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5rqZQR"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5rqZQR"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_BOOST_ASIO"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5rqZQR'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2767e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2767e.dir/build.make CMakeFiles/cmTC_2767e.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5rqZQR'
+        Building CXX object CMakeFiles/cmTC_2767e.dir/HAVE_BOOST_ASIO.cpp.o
+        /usr/bin/c++   -std=c++20 -fPIE -o CMakeFiles/cmTC_2767e.dir/HAVE_BOOST_ASIO.cpp.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5rqZQR/HAVE_BOOST_ASIO.cpp
+        Linking CXX executable cmTC_2767e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2767e.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_2767e.dir/HAVE_BOOST_ASIO.cpp.o -o cmTC_2767e 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5rqZQR'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "src/antenna/CMakeLists.txt:2 (check_cxx_source_compiles)"
+    checks:
+      - "Performing Test HAVE_STD_BESSEL_FUNC"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6ql0ix"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6ql0ix"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STD_BESSEL_FUNC"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6ql0ix'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c2849/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c2849.dir/build.make CMakeFiles/cmTC_c2849.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6ql0ix'
+        Building CXX object CMakeFiles/cmTC_c2849.dir/src.cxx.o
+        /usr/bin/c++ -DHAVE_STD_BESSEL_FUNC  -std=c++20 -fPIE -o CMakeFiles/cmTC_c2849.dir/src.cxx.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6ql0ix/src.cxx
+        Linking CXX executable cmTC_c2849
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c2849.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_c2849.dir/src.cxx.o -o cmTC_c2849 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-6ql0ix'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFiles.cmake:132 (try_compile)"
+      - "src/core/CMakeLists.txt:28 (check_include_files)"
+    checks:
+      - "Looking for include files boost/units/quantity.hpp, boost/units/systems/si.hpp"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-j5WCrZ"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-j5WCrZ"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_BOOST_UNITS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-j5WCrZ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_63abf/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_63abf.dir/build.make CMakeFiles/cmTC_63abf.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-j5WCrZ'
+        Building CXX object CMakeFiles/cmTC_63abf.dir/HAVE_BOOST_UNITS.cpp.o
+        /usr/bin/c++   -std=c++20 -fPIE -o CMakeFiles/cmTC_63abf.dir/HAVE_BOOST_UNITS.cpp.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-j5WCrZ/HAVE_BOOST_UNITS.cpp
+        Linking CXX executable cmTC_63abf
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_63abf.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_63abf.dir/HAVE_BOOST_UNITS.cpp.o -o cmTC_63abf 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-j5WCrZ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "src/fd-net-device/CMakeLists.txt:3 (check_include_file)"
+    checks:
+      - "Looking for net/ethernet.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-qe1jx9"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-qe1jx9"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_NET_ETHERNET_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-qe1jx9'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_604a6/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_604a6.dir/build.make CMakeFiles/cmTC_604a6.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-qe1jx9'
+        Building C object CMakeFiles/cmTC_604a6.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_604a6.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-qe1jx9/CheckIncludeFile.c
+        Linking C executable cmTC_604a6
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_604a6.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_604a6.dir/CheckIncludeFile.c.o -o cmTC_604a6 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-qe1jx9'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "src/fd-net-device/CMakeLists.txt:7 (check_include_file)"
+    checks:
+      - "Looking for netpacket/packet.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-7lUhcT"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-7lUhcT"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_PACKET_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-7lUhcT'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b19b0/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b19b0.dir/build.make CMakeFiles/cmTC_b19b0.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-7lUhcT'
+        Building C object CMakeFiles/cmTC_b19b0.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_b19b0.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-7lUhcT/CheckIncludeFile.c
+        Linking C executable cmTC_b19b0
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b19b0.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_b19b0.dir/CheckIncludeFile.c.o -o cmTC_b19b0 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-7lUhcT'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "src/fd-net-device/CMakeLists.txt:11 (check_include_file)"
+    checks:
+      - "Looking for net/if.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-w0L8iz"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-w0L8iz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_IF_NETS_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-w0L8iz'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d80bf/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d80bf.dir/build.make CMakeFiles/cmTC_d80bf.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-w0L8iz'
+        Building C object CMakeFiles/cmTC_d80bf.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_d80bf.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-w0L8iz/CheckIncludeFile.c
+        Linking C executable cmTC_d80bf
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d80bf.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_d80bf.dir/CheckIncludeFile.c.o -o cmTC_d80bf 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-w0L8iz'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "src/fd-net-device/CMakeLists.txt:15 (check_include_file)"
+    checks:
+      - "Looking for linux/if_tun.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-c9jBou"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-c9jBou"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_IF_TUN_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-c9jBou'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2bdad/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2bdad.dir/build.make CMakeFiles/cmTC_2bdad.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-c9jBou'
+        Building C object CMakeFiles/cmTC_2bdad.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_2bdad.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-c9jBou/CheckIncludeFile.c
+        Linking C executable cmTC_2bdad
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2bdad.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_2bdad.dir/CheckIncludeFile.c.o -o cmTC_2bdad 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-c9jBou'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "src/fd-net-device/CMakeLists.txt:19 (check_include_file)"
+    checks:
+      - "Looking for net/netmap_user.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uyJUIK"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uyJUIK"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_NETMAP_USER_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uyJUIK'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_016ad/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_016ad.dir/build.make CMakeFiles/cmTC_016ad.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uyJUIK'
+        Building C object CMakeFiles/cmTC_016ad.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_016ad.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uyJUIK/CheckIncludeFile.c
+        /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uyJUIK/CheckIncludeFile.c:1:10: fatal error: net/netmap_user.h: No such file or directory
+            1 | #include <net/netmap_user.h>
+              |          ^~~~~~~~~~~~~~~~~~~
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_016ad.dir/build.make:78: CMakeFiles/cmTC_016ad.dir/CheckIncludeFile.c.o] Error 1
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uyJUIK'
+        gmake: *** [Makefile:127: cmTC_016ad/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckIncludeFile.cmake:90 (try_compile)"
+      - "src/fd-net-device/CMakeLists.txt:23 (check_include_file)"
+    checks:
+      - "Looking for sys/ioctl.h"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-B6eACT"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-B6eACT"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_IOCTL_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-B6eACT'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_aafb4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_aafb4.dir/build.make CMakeFiles/cmTC_aafb4.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-B6eACT'
+        Building C object CMakeFiles/cmTC_aafb4.dir/CheckIncludeFile.c.o
+        /usr/bin/cc   -fPIE -o CMakeFiles/cmTC_aafb4.dir/CheckIncludeFile.c.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-B6eACT/CheckIncludeFile.c
+        Linking C executable cmTC_aafb4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_aafb4.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_aafb4.dir/CheckIncludeFile.c.o -o cmTC_aafb4 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-B6eACT'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCompilerFlag.cmake:52 (cmake_check_compiler_flag)"
+      - "/usr/share/cmake-3.28/Modules/GenerateExportHeader.cmake:238 (check_compiler_flag)"
+      - "/usr/share/cmake-3.28/Modules/GenerateExportHeader.cmake:419 (_test_compiler_hidden_visibility)"
+      - "build-support/custom-modules/ns3-module-macros.cmake:192 (generate_export_header)"
+      - "src/internet/CMakeLists.txt:338 (build_lib)"
+    checks:
+      - "Performing Test COMPILER_HAS_HIDDEN_VISIBILITY"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uNBGcp"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uNBGcp"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "COMPILER_HAS_HIDDEN_VISIBILITY"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uNBGcp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_389d3/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_389d3.dir/build.make CMakeFiles/cmTC_389d3.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uNBGcp'
+        Building CXX object CMakeFiles/cmTC_389d3.dir/src.cxx.o
+        /usr/bin/c++ -DCOMPILER_HAS_HIDDEN_VISIBILITY  -std=c++20 -fPIE   -fvisibility=hidden -o CMakeFiles/cmTC_389d3.dir/src.cxx.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uNBGcp/src.cxx
+        Linking CXX executable cmTC_389d3
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_389d3.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_389d3.dir/src.cxx.o -o cmTC_389d3 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-uNBGcp'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCompilerFlag.cmake:52 (cmake_check_compiler_flag)"
+      - "/usr/share/cmake-3.28/Modules/GenerateExportHeader.cmake:239 (check_compiler_flag)"
+      - "/usr/share/cmake-3.28/Modules/GenerateExportHeader.cmake:419 (_test_compiler_hidden_visibility)"
+      - "build-support/custom-modules/ns3-module-macros.cmake:192 (generate_export_header)"
+      - "src/internet/CMakeLists.txt:338 (build_lib)"
+    checks:
+      - "Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5PXlGN"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5PXlGN"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "COMPILER_HAS_HIDDEN_INLINE_VISIBILITY"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5PXlGN'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c6438/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c6438.dir/build.make CMakeFiles/cmTC_c6438.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5PXlGN'
+        Building CXX object CMakeFiles/cmTC_c6438.dir/src.cxx.o
+        /usr/bin/c++ -DCOMPILER_HAS_HIDDEN_INLINE_VISIBILITY  -std=c++20 -fPIE   -fvisibility-inlines-hidden -o CMakeFiles/cmTC_c6438.dir/src.cxx.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5PXlGN/src.cxx
+        Linking CXX executable cmTC_c6438
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c6438.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_c6438.dir/src.cxx.o -o cmTC_c6438 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-5PXlGN'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSourceCompiles.cmake:77 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/GenerateExportHeader.cmake:206 (check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/GenerateExportHeader.cmake:263 (_check_cxx_compiler_attribute)"
+      - "/usr/share/cmake-3.28/Modules/GenerateExportHeader.cmake:420 (_test_compiler_has_deprecated)"
+      - "build-support/custom-modules/ns3-module-macros.cmake:192 (generate_export_header)"
+      - "src/internet/CMakeLists.txt:338 (build_lib)"
+    checks:
+      - "Performing Test COMPILER_HAS_DEPRECATED_ATTR"
+    directories:
+      source: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V9XTK6"
+      binary: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V9XTK6"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/custom-modules;/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/build-support/3rd-party"
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "COMPILER_HAS_DEPRECATED_ATTR"
+      cached: true
+      stdout: |
+        Change Dir: '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V9XTK6'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_bd905/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_bd905.dir/build.make CMakeFiles/cmTC_bd905.dir/build
+        gmake[1]: Entering directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V9XTK6'
+        Building CXX object CMakeFiles/cmTC_bd905.dir/src.cxx.o
+        /usr/bin/c++ -DCOMPILER_HAS_DEPRECATED_ATTR  -std=c++20 -fPIE -o CMakeFiles/cmTC_bd905.dir/src.cxx.o -c /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V9XTK6/src.cxx
+        /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V9XTK6/src.cxx: In function ‘int main()’:
+        /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V9XTK6/src.cxx:2:33: warning: ‘int somefunc()’ is deprecated [-Wdeprecated-declarations]
+            2 |     int main() { return somefunc();}
+              |                         ~~~~~~~~^~
+        /home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V9XTK6/src.cxx:1:37: note: declared here
+            1 | __attribute__((__deprecated__)) int somefunc() { return 0; }
+              |                                     ^~~~~~~~
+        Linking CXX executable cmTC_bd905
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bd905.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_bd905.dir/src.cxx.o -o cmTC_bd905 
+        gmake[1]: Leaving directory '/home/debashmita/ns-allinone-3.45/rttcalcvul/ns-3.45-wormhole/cmake-cache/CMakeFiles/CMakeScratch/TryCompile-V9XTK6'
+        
+      exitCode: 0
+...

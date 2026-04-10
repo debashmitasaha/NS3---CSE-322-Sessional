@@ -1,0 +1,30 @@
+[DEBUG RecvRequest] Node 6 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=6.1786  A(RTT/hop)=64.2916ms  E(RTT/hop)=64.2916ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[DEBUG RecvRequest] Node 3 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=8.1635  A(RTT/hop)=65.0578ms  E(RTT/hop)=64.6747ms  mu(fixed2.5)=2.5ms  |A-E|=0.383127ms  localStd=0.383127ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 5 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=9.31373  A(RTT/hop)=90.1656ms  E(RTT/hop)=73.1717ms  mu(fixed2.5)=2.5ms  |A-E|=16.9939ms  localStd=12.0206ms  score=1/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 3 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=14.4142  A(RTT/hop)=123.677ms  E(RTT/hop)=85.7981ms  mu(fixed2.5)=2.5ms  |A-E|=37.8792ms  localStd=24.2208ms  score=2/3  [rtt_anomaly]
+[DEBUG RecvRequest] Node 5 is destination, calling SendReply, EnableWrmAttack=0
+[AODV Node 0]  t=19.3207  A(RTT/hop)=203.821ms  E(RTT/hop)=109.403ms  mu(fixed2.5)=2.5ms  |A-E|=94.4185ms  localStd=51.9426ms  score=3/3  [YES_WORMHOLE]
+
+[AODV] !!! WORMHOLE DETECTED on Node 0 !!!
+  t=19.3207  A(RTT/hop)=203.821ms  E(RTT/hop)=109.403ms
+  RTT_std=51.9426ms  LocalStd=51.9426ms  mu=2.5ms
+  |A-E|=94.4185ms  > mu=2.5ms
+  HopAnomaly=no (measured=1 expected=0)
+  LikelyCongestion=no
+  ConfidenceScore=3 >= threshold=3
+  Wormhole confirmed on hop toward 10.0.1.6
+
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=20 Flows=18 PktPerSec=60 Speed=5 Mobility=ON Area=500x500m TxPower=20dBm
+Throughput: 983.214 Kbps
+Avg Delay : 184.110838 ms
+PDR       : 97.036177 %
+Drop Ratio: 0.898313 %
+Energy    : 336.68 J
+Detected  : yes
+Command 'build/scratch/ns3.45-newWormhole_basepaper-default --EnableWormhole=false --AdaptiveMu=false --nNodes=20 --nFlows=18 --pktPerSec=60 --speed=5 --simTime=20 --mobility=true --coverageSide=500 --txPowerDbm=20 --enableFlowMonitor=true --enableEnergyModel=true --outputPrefix=basepaper_results_by_node/node_20/80211/raw/run_flows_18_normal --enableDebugArtifacts=false' died with <Signals.SIGSEGV: 11>.

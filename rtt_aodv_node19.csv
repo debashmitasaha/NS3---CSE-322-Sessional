@@ -1,0 +1,2 @@
+SimTime_s,Dst,Sender,FullRTT_ms,HopCount,A_RTT_PerHop_ms,TT_ms,PT_ms,PD_ms,E_RTT_PerHop_ms,RTT_Std_ms,LocalStd_ms,Mu_ms,Diff_ms,HopAnomaly,LikelyCongestion,ConfidenceScore,Threshold,Detected
+11.3028,10.0.1.7,10.0.1.75,39.259,2,19.6295,0.0174545,9.79647,0.000833333,19.6295,0,0,2.5,0,no,no,0,3,calibrating

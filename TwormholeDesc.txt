@@ -1,0 +1,1697 @@
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 1 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.000365671 Mbps
+	  Delay:      +1.00148e+09ns
+Not wormtunnel: Source: 10.1.2.2 --> Destination 10.1.2.1
+	  Flow 2 (10.1.2.2 -> 10.1.2.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0450096 Mbps
+	  Delay:      +8.13628e+06ns
+Not wormtunnel: Source: 10.1.2.1 --> Destination 10.1.2.2
+	  Flow 3 (10.1.2.1 -> 10.1.2.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0480922 Mbps
+	  Delay:      +7.61477e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 4 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0728328 Mbps
+	  Delay:      +5.0281e+06ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 5 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   962268
+	  Throughput: 0.124531 Mbps
+	  Delay:      +9.52068e+08ns
+Not wormtunnel: Source: 192.168.1.2 --> Destination 192.168.1.1
+	  Flow 1 (192.168.1.2 -> 192.168.1.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.366065 Mbps
+	  Delay:      +1.0004e+06ns
+Not wormtunnel: Source: 10.1.2.2 --> Destination 10.1.2.1
+	  Flow 2 (10.1.2.2 -> 10.1.2.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0276314 Mbps
+	  Delay:      +1.32534e+07ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 3 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0543593 Mbps
+	  Delay:      +6.73686e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 4 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0198657 Mbps
+	  Delay:      +1.84343e+07ns
+Not wormtunnel: Source: 192.168.1.1 --> Destination 192.168.1.2
+	  Flow 5 (192.168.1.1 -> 192.168.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.366065 Mbps
+	  Delay:      +1.0004e+06ns
+Not wormtunnel: Source: 10.1.2.1 --> Destination 10.1.2.2
+	  Flow 6 (10.1.2.1 -> 10.1.2.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0479781 Mbps
+	  Delay:      +7.63288e+06ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 7 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   962268
+	  Throughput: 0.124531 Mbps
+	  Delay:      +9.60411e+08ns
+Not wormtunnel: Source: 192.168.1.2 --> Destination 192.168.1.1
+	  Flow 1 (192.168.1.2 -> 192.168.1.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.366065 Mbps
+	  Delay:      +1.0004e+06ns
+Not wormtunnel: Source: 10.1.2.2 --> Destination 10.1.2.1
+	  Flow 2 (10.1.2.2 -> 10.1.2.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0276314 Mbps
+	  Delay:      +1.32534e+07ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 3 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0543593 Mbps
+	  Delay:      +6.73686e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 4 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0198657 Mbps
+	  Delay:      +1.84343e+07ns
+Not wormtunnel: Source: 192.168.1.1 --> Destination 192.168.1.2
+	  Flow 5 (192.168.1.1 -> 192.168.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.366065 Mbps
+	  Delay:      +1.0004e+06ns
+Not wormtunnel: Source: 10.1.2.1 --> Destination 10.1.2.2
+	  Flow 6 (10.1.2.1 -> 10.1.2.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0479781 Mbps
+	  Delay:      +7.63288e+06ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 7 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   962268
+	  Throughput: 0.124531 Mbps
+	  Delay:      +9.60411e+08ns
+Not wormtunnel: Source: 192.168.1.2 --> Destination 192.168.1.1
+	  Flow 1 (192.168.1.2 -> 192.168.1.1)
+	  Tx Bytes:   96
+	  Rx Bytes:   96
+	  Throughput: 7.95896e-06 Mbps
+	  Delay:      +2.0008e+06ns
+Not wormtunnel: Source: 10.1.2.2 --> Destination 10.1.2.1
+	  Flow 2 (10.1.2.2 -> 10.1.2.1)
+	  Tx Bytes:   96
+	  Rx Bytes:   96
+	  Throughput: 7.95896e-06 Mbps
+	  Delay:      +1.00395e+09ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 3 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   96
+	  Rx Bytes:   96
+	  Throughput: 7.95929e-06 Mbps
+	  Delay:      +1.87833e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 4 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   96
+	  Rx Bytes:   96
+	  Throughput: 7.96008e-06 Mbps
+	  Delay:      +2.22756e+07ns
+Not wormtunnel: Source: 192.168.1.1 --> Destination 192.168.1.2
+	  Flow 5 (192.168.1.1 -> 192.168.1.2)
+	  Tx Bytes:   96
+	  Rx Bytes:   96
+	  Throughput: 7.95947e-06 Mbps
+	  Delay:      +2.0008e+06ns
+Not wormtunnel: Source: 10.1.2.1 --> Destination 10.1.2.2
+	  Flow 6 (10.1.2.1 -> 10.1.2.2)
+	  Tx Bytes:   96
+	  Rx Bytes:   96
+	  Throughput: 7.96018e-06 Mbps
+	  Delay:      +1.00217e+09ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 7 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   208260
+	  Throughput: 0.0281941 Mbps
+	  Delay:      +4.67016e+11ns
+Not wormtunnel: Source: 10.0.1.4 --> Destination 10.0.1.3
+	  Flow 8 (10.0.1.4 -> 10.0.1.3)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.116028 Mbps
+	  Delay:      +3.15622e+06ns
+Not wormtunnel: Source: 192.168.1.2 --> Destination 192.168.1.1
+	  Flow 1 (192.168.1.2 -> 192.168.1.1)
+	  Tx Bytes:   144
+	  Rx Bytes:   144
+	  Throughput: 1.22045e-05 Mbps
+	  Delay:      +3.0012e+06ns
+Not wormtunnel: Source: 10.1.2.2 --> Destination 10.1.2.1
+	  Flow 2 (10.1.2.2 -> 10.1.2.1)
+	  Tx Bytes:   144
+	  Rx Bytes:   144
+	  Throughput: 1.22043e-05 Mbps
+	  Delay:      +1.86686e+07ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 3 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   96
+	  Rx Bytes:   96
+	  Throughput: 8.13665e-06 Mbps
+	  Delay:      +7.04139e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 4 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   96
+	  Rx Bytes:   96
+	  Throughput: 8.1375e-06 Mbps
+	  Delay:      +1.60334e+07ns
+Not wormtunnel: Source: 192.168.1.1 --> Destination 192.168.1.2
+	  Flow 5 (192.168.1.1 -> 192.168.1.2)
+	  Tx Bytes:   192
+	  Rx Bytes:   192
+	  Throughput: 1.62761e-05 Mbps
+	  Delay:      +4.0016e+06ns
+Not wormtunnel: Source: 10.1.2.1 --> Destination 10.1.2.2
+	  Flow 6 (10.1.2.1 -> 10.1.2.2)
+	  Tx Bytes:   192
+	  Rx Bytes:   192
+	  Throughput: 1.62756e-05 Mbps
+	  Delay:      +1.26425e+07ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 7 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   278748
+	  Throughput: 0.036074 Mbps
+	  Delay:      +1.72666e+11ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 8 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 1.20236 Mbps
+	  Delay:      +304577ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 1 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.171485 Mbps
+	  Delay:      +2.13553e+06ns
+Not wormtunnel: Source: 192.168.1.2 --> Destination 192.168.1.1
+	  Flow 2 (192.168.1.2 -> 192.168.1.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.366065 Mbps
+	  Delay:      +1.0004e+06ns
+Not wormtunnel: Source: 10.1.2.1 --> Destination 10.1.2.2
+	  Flow 3 (10.1.2.1 -> 10.1.2.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.000182923 Mbps
+	  Delay:      +2.002e+09ns
+Not wormtunnel: Source: 192.168.1.1 --> Destination 192.168.1.2
+	  Flow 4 (192.168.1.1 -> 192.168.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.366065 Mbps
+	  Delay:      +1.0004e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 5 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 1.20394 Mbps
+	  Delay:      +304176ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 6 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   962268
+	  Throughput: 0.124531 Mbps
+	  Delay:      +9.55259e+08ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 1 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   0
+	  Throughput: -0 Mbps
+	  Delay:      +0ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 1 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   0
+	  Throughput: -0 Mbps
+	  Delay:      +0ns
+Not wormtunnel: Source: 192.168.1.2 --> Destination 192.168.1.1
+	  Flow 1 (192.168.1.2 -> 192.168.1.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.366065 Mbps
+	  Delay:      +1.0004e+06ns
+Not wormtunnel: Source: 192.168.1.1 --> Destination 192.168.1.2
+	  Flow 2 (192.168.1.1 -> 192.168.1.2)
+	  Tx Bytes:   96
+	  Rx Bytes:   96
+	  Throughput: 0.0786938 Mbps
+	  Delay:      +2.0008e+06ns
+Not wormtunnel: Source: 10.1.2.2 --> Destination 10.1.2.1
+	  Flow 3 (10.1.2.2 -> 10.1.2.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0637127 Mbps
+	  Delay:      +5.74785e+06ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 4 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.403093 Mbps
+	  Delay:      +908502ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 5 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   96
+	  Rx Bytes:   48
+	  Throughput: 0.0803769 Mbps
+	  Delay:      +4.55617e+06ns
+Not wormtunnel: Source: 10.1.2.1 --> Destination 10.1.2.2
+	  Flow 6 (10.1.2.1 -> 10.1.2.2)
+	  Tx Bytes:   96
+	  Rx Bytes:   48
+	  Throughput: 0.000365239 Mbps
+	  Delay:      +1.00266e+09ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 7 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   962268
+	  Throughput: 0.124531 Mbps
+	  Delay:      +9.45195e+08ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 1 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   0
+	  Throughput: -0 Mbps
+	  Delay:      +0ns
+Not wormtunnel: Source: 192.168.1.2 --> Destination 192.168.1.1
+	  Flow 1 (192.168.1.2 -> 192.168.1.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.366065 Mbps
+	  Delay:      +1.0004e+06ns
+Not wormtunnel: Source: 192.168.1.1 --> Destination 192.168.1.2
+	  Flow 2 (192.168.1.1 -> 192.168.1.2)
+	  Tx Bytes:   96
+	  Rx Bytes:   96
+	  Throughput: 0.0786896 Mbps
+	  Delay:      +2.0008e+06ns
+Not wormtunnel: Source: 10.1.2.2 --> Destination 10.1.2.1
+	  Flow 3 (10.1.2.2 -> 10.1.2.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0636076 Mbps
+	  Delay:      +5.75735e+06ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 4 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.402429 Mbps
+	  Delay:      +910002ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 5 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   96
+	  Rx Bytes:   48
+	  Throughput: 0.0802799 Mbps
+	  Delay:      +4.56167e+06ns
+Not wormtunnel: Source: 10.1.2.1 --> Destination 10.1.2.2
+	  Flow 6 (10.1.2.1 -> 10.1.2.2)
+	  Tx Bytes:   96
+	  Rx Bytes:   48
+	  Throughput: 0.000365237 Mbps
+	  Delay:      +1.00267e+09ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 7 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   962268
+	  Throughput: 0.124531 Mbps
+	  Delay:      +9.45679e+08ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 1 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   955860
+	  Throughput: 0.123697 Mbps
+	  Delay:      +3.94539e+09ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 2 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0817891 Mbps
+	  Delay:      +4.4775e+06ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.4
+	  Flow 3 (10.0.1.3 -> 10.0.1.4)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0399903 Mbps
+	  Delay:      +9.1575e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 4 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   30
+	  Rx Bytes:   30
+	  Throughput: 0.0976666 Mbps
+	  Delay:      +2.3435e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.1
+	  Flow 5 (10.0.1.2 -> 10.0.1.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0349521 Mbps
+	  Delay:      +1.04775e+07ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 1 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   955860
+	  Throughput: 0.123697 Mbps
+	  Delay:      +3.93473e+09ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 2 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0817891 Mbps
+	  Delay:      +4.4775e+06ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.4
+	  Flow 3 (10.0.1.3 -> 10.0.1.4)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0399903 Mbps
+	  Delay:      +9.1575e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 4 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   30
+	  Rx Bytes:   30
+	  Throughput: 0.0976666 Mbps
+	  Delay:      +2.3435e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.1
+	  Flow 5 (10.0.1.2 -> 10.0.1.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0349521 Mbps
+	  Delay:      +1.04775e+07ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 1 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   955860
+	  Throughput: 0.123697 Mbps
+	  Delay:      +3.93473e+09ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 2 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0817891 Mbps
+	  Delay:      +4.4775e+06ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.4
+	  Flow 3 (10.0.1.3 -> 10.0.1.4)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0399903 Mbps
+	  Delay:      +9.1575e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 4 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   30
+	  Rx Bytes:   30
+	  Throughput: 0.0976666 Mbps
+	  Delay:      +2.3435e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.1
+	  Flow 5 (10.0.1.2 -> 10.0.1.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0349521 Mbps
+	  Delay:      +1.04775e+07ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 1 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   955860
+	  Throughput: 0.1237 Mbps
+	  Delay:      +2.55013e+09ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 2 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0326134 Mbps
+	  Delay:      +1.12288e+07ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.4
+	  Flow 3 (10.0.1.3 -> 10.0.1.4)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.03864 Mbps
+	  Delay:      +9.4775e+06ns
+Not wormtunnel: Source: 192.168.1.2 --> Destination 192.168.1.1
+	  Flow 4 (192.168.1.2 -> 192.168.1.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.366065 Mbps
+	  Delay:      +1.0004e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.1
+	  Flow 5 (10.0.1.2 -> 10.0.1.1)
+	  Tx Bytes:   96
+	  Rx Bytes:   96
+	  Throughput: 0.100433 Mbps
+	  Delay:      +2.85534e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 6 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   30
+	  Rx Bytes:   30
+	  Throughput: 0.0193328 Mbps
+	  Delay:      +1.1839e+07ns
+    Wormtunnel: Source: 10.0.1.1 --> Destination 10.0.1.4
+	  Flow 1 (10.0.1.1 -> 10.0.1.4)
+	  Tx Bytes:   962268
+	  Rx Bytes:   955860
+	  Throughput: 0.1237 Mbps
+	  Delay:      +2.55013e+09ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.2
+	  Flow 2 (10.0.1.3 -> 10.0.1.2)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.0326134 Mbps
+	  Delay:      +1.12288e+07ns
+Not wormtunnel: Source: 10.0.1.3 --> Destination 10.0.1.4
+	  Flow 3 (10.0.1.3 -> 10.0.1.4)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.03864 Mbps
+	  Delay:      +9.4775e+06ns
+Not wormtunnel: Source: 192.168.1.2 --> Destination 192.168.1.1
+	  Flow 4 (192.168.1.2 -> 192.168.1.1)
+	  Tx Bytes:   48
+	  Rx Bytes:   48
+	  Throughput: 0.366065 Mbps
+	  Delay:      +1.0004e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.1
+	  Flow 5 (10.0.1.2 -> 10.0.1.1)
+	  Tx Bytes:   96
+	  Rx Bytes:   96
+	  Throughput: 0.100433 Mbps
+	  Delay:      +2.85534e+06ns
+Not wormtunnel: Source: 10.0.1.2 --> Destination 10.0.1.3
+	  Flow 6 (10.0.1.2 -> 10.0.1.3)
+	  Tx Bytes:   30
+	  Rx Bytes:   30
+	  Throughput: 0.0193328 Mbps
+	  Delay:      +1.1839e+07ns
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.5)  TxBytes=2051300  RxBytes=2051300  Throughput=267.142Kbps  Delay=+2.89132e+10ns  Lost=0
+Flow 2 (10.0.1.4 -> 10.0.1.3)  TxBytes=48  RxBytes=48  Throughput=79.4071Kbps  Delay=+4.7225e+06ns  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=39.1338Kbps  Delay=+9.5825e+06ns  Lost=0
+Flow 4 (10.0.1.3 -> 10.0.1.4)  TxBytes=30  RxBytes=30  Throughput=19.8206Kbps  Delay=+1.18248e+07ns  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  TxBytes=48  RxBytes=48  Throughput=33.3032Kbps  Delay=+1.12602e+07ns  Lost=0
+Flow 6 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=146.341Kbps  Delay=+2.5625e+06ns  Lost=0
+Flow 7 (10.0.1.5 -> 10.0.1.1)  TxBytes=93292  RxBytes=93292  Throughput=12.212Kbps  Delay=+8.67709e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.5)  TxBytes=2052444  RxBytes=2052444  Throughput=267.359Kbps  Delay=+1.49076e+10ns  Lost=0
+Flow 2 (192.168.1.2 -> 192.168.1.1)  TxBytes=48  RxBytes=48  Throughput=374.85Kbps  Delay=+1.0004e+06ns  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=79.4071Kbps  Delay=+4.7225e+06ns  Lost=0
+Flow 4 (192.168.1.1 -> 192.168.1.2)  TxBytes=30  RxBytes=30  Throughput=234.315Kbps  Delay=+1.00026e+06ns  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=145.208Kbps  Delay=+2.5825e+06ns  Lost=0
+Flow 6 (10.0.1.5 -> 10.0.1.1)  TxBytes=93344  RxBytes=93344  Throughput=12.2124Kbps  Delay=+3.71485e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.5)  TxBytes=2052444  RxBytes=2052444  Throughput=267.359Kbps  Delay=+1.49076e+10ns  Lost=0
+Flow 2 (192.168.1.2 -> 192.168.1.1)  TxBytes=48  RxBytes=48  Throughput=374.85Kbps  Delay=+1.0004e+06ns  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=79.4071Kbps  Delay=+4.7225e+06ns  Lost=0
+Flow 4 (192.168.1.1 -> 192.168.1.2)  TxBytes=30  RxBytes=30  Throughput=234.315Kbps  Delay=+1.00026e+06ns  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=145.208Kbps  Delay=+2.5825e+06ns  Lost=0
+Flow 6 (10.0.1.5 -> 10.0.1.1)  TxBytes=93344  RxBytes=93344  Throughput=12.2124Kbps  Delay=+3.71485e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.5)  TxBytes=2051300  RxBytes=2051300  Throughput=267.135Kbps  Delay=+2.88134e+10ns  Lost=0
+Flow 2 (10.0.1.4 -> 10.0.1.3)  TxBytes=48  RxBytes=48  Throughput=79.4071Kbps  Delay=+4.7225e+06ns  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=39.1338Kbps  Delay=+9.5825e+06ns  Lost=0
+Flow 4 (10.0.1.3 -> 10.0.1.4)  TxBytes=30  RxBytes=30  Throughput=19.8206Kbps  Delay=+1.18248e+07ns  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  TxBytes=48  RxBytes=48  Throughput=33.3032Kbps  Delay=+1.12602e+07ns  Lost=0
+Flow 6 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=146.341Kbps  Delay=+2.5625e+06ns  Lost=0
+Flow 7 (10.0.1.5 -> 10.0.1.1)  TxBytes=93292  RxBytes=93292  Throughput=12.212Kbps  Delay=+8.69235e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.5)  TxBytes=2051300  RxBytes=2051300  Throughput=267.142Kbps  Delay=+2.89132e+10ns  Lost=0
+Flow 2 (10.0.1.4 -> 10.0.1.3)  TxBytes=48  RxBytes=48  Throughput=79.4071Kbps  Delay=+4.7225e+06ns  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=39.1338Kbps  Delay=+9.5825e+06ns  Lost=0
+Flow 4 (10.0.1.3 -> 10.0.1.4)  TxBytes=30  RxBytes=30  Throughput=19.8206Kbps  Delay=+1.18248e+07ns  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  TxBytes=48  RxBytes=48  Throughput=33.3032Kbps  Delay=+1.12602e+07ns  Lost=0
+Flow 6 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=146.341Kbps  Delay=+2.5625e+06ns  Lost=0
+Flow 7 (10.0.1.5 -> 10.0.1.1)  TxBytes=93292  RxBytes=93292  Throughput=12.212Kbps  Delay=+8.67709e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.5)  TxBytes=2051300  RxBytes=2051300  Throughput=267.142Kbps  Delay=+2.89132e+10ns  Lost=0
+Flow 2 (10.0.1.4 -> 10.0.1.3)  TxBytes=48  RxBytes=48  Throughput=79.4071Kbps  Delay=+4.7225e+06ns  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=39.1338Kbps  Delay=+9.5825e+06ns  Lost=0
+Flow 4 (10.0.1.3 -> 10.0.1.4)  TxBytes=30  RxBytes=30  Throughput=19.8206Kbps  Delay=+1.18248e+07ns  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  TxBytes=48  RxBytes=48  Throughput=33.3032Kbps  Delay=+1.12602e+07ns  Lost=0
+Flow 6 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=146.341Kbps  Delay=+2.5625e+06ns  Lost=0
+Flow 7 (10.0.1.5 -> 10.0.1.1)  TxBytes=93292  RxBytes=93292  Throughput=12.212Kbps  Delay=+8.67709e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.5)  TxBytes=2051300  RxBytes=2051300  Throughput=267.135Kbps  Delay=+2.88134e+10ns  Lost=0
+Flow 2 (10.0.1.4 -> 10.0.1.3)  TxBytes=48  RxBytes=48  Throughput=79.4071Kbps  Delay=+4.7225e+06ns  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=39.1338Kbps  Delay=+9.5825e+06ns  Lost=0
+Flow 4 (10.0.1.3 -> 10.0.1.4)  TxBytes=30  RxBytes=30  Throughput=19.8206Kbps  Delay=+1.18248e+07ns  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  TxBytes=48  RxBytes=48  Throughput=33.3032Kbps  Delay=+1.12602e+07ns  Lost=0
+Flow 6 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=146.341Kbps  Delay=+2.5625e+06ns  Lost=0
+Flow 7 (10.0.1.5 -> 10.0.1.1)  TxBytes=93292  RxBytes=93292  Throughput=12.212Kbps  Delay=+8.69235e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.5)  TxBytes=2051300  RxBytes=2051300  Throughput=267.142Kbps  Delay=+2.89132e+10ns  Lost=0
+Flow 2 (10.0.1.4 -> 10.0.1.3)  TxBytes=48  RxBytes=48  Throughput=79.4071Kbps  Delay=+4.7225e+06ns  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=39.1338Kbps  Delay=+9.5825e+06ns  Lost=0
+Flow 4 (10.0.1.3 -> 10.0.1.4)  TxBytes=30  RxBytes=30  Throughput=19.8206Kbps  Delay=+1.18248e+07ns  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  TxBytes=48  RxBytes=48  Throughput=33.3032Kbps  Delay=+1.12602e+07ns  Lost=0
+Flow 6 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=146.341Kbps  Delay=+2.5625e+06ns  Lost=0
+Flow 7 (10.0.1.5 -> 10.0.1.1)  TxBytes=93292  RxBytes=93292  Throughput=12.212Kbps  Delay=+8.67709e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.5)  TxBytes=2051300  RxBytes=2051300  Throughput=267.135Kbps  Delay=+2.88134e+10ns  Lost=0
+Flow 2 (10.0.1.4 -> 10.0.1.3)  TxBytes=48  RxBytes=48  Throughput=79.4071Kbps  Delay=+4.7225e+06ns  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=39.1338Kbps  Delay=+9.5825e+06ns  Lost=0
+Flow 4 (10.0.1.3 -> 10.0.1.4)  TxBytes=30  RxBytes=30  Throughput=19.8206Kbps  Delay=+1.18248e+07ns  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  TxBytes=48  RxBytes=48  Throughput=33.3032Kbps  Delay=+1.12602e+07ns  Lost=0
+Flow 6 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=146.341Kbps  Delay=+2.5625e+06ns  Lost=0
+Flow 7 (10.0.1.5 -> 10.0.1.1)  TxBytes=93292  RxBytes=93292  Throughput=12.212Kbps  Delay=+8.69235e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.5)  TxBytes=2051300  RxBytes=2051300  Throughput=267.135Kbps  Delay=+2.88134e+10ns  Lost=0
+Flow 2 (10.0.1.4 -> 10.0.1.3)  TxBytes=48  RxBytes=48  Throughput=79.4071Kbps  Delay=+4.7225e+06ns  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=39.1338Kbps  Delay=+9.5825e+06ns  Lost=0
+Flow 4 (10.0.1.3 -> 10.0.1.4)  TxBytes=30  RxBytes=30  Throughput=19.8206Kbps  Delay=+1.18248e+07ns  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  TxBytes=48  RxBytes=48  Throughput=33.3032Kbps  Delay=+1.12602e+07ns  Lost=0
+Flow 6 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=146.341Kbps  Delay=+2.5625e+06ns  Lost=0
+Flow 7 (10.0.1.5 -> 10.0.1.1)  TxBytes=93292  RxBytes=93292  Throughput=12.212Kbps  Delay=+8.69235e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.5)  TxBytes=2051300  RxBytes=2051300  Throughput=267.142Kbps  Delay=+2.89132e+10ns  Lost=0
+Flow 2 (10.0.1.4 -> 10.0.1.3)  TxBytes=48  RxBytes=48  Throughput=79.4071Kbps  Delay=+4.7225e+06ns  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=39.1338Kbps  Delay=+9.5825e+06ns  Lost=0
+Flow 4 (10.0.1.3 -> 10.0.1.4)  TxBytes=30  RxBytes=30  Throughput=19.8206Kbps  Delay=+1.18248e+07ns  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  TxBytes=48  RxBytes=48  Throughput=33.3032Kbps  Delay=+1.12602e+07ns  Lost=0
+Flow 6 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=146.341Kbps  Delay=+2.5625e+06ns  Lost=0
+Flow 7 (10.0.1.5 -> 10.0.1.1)  TxBytes=93292  RxBytes=93292  Throughput=12.212Kbps  Delay=+8.67709e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.5)  TxBytes=2027276  RxBytes=2027276  Throughput=264.018Kbps  Delay=+1.3595e+10ns  Lost=0
+Flow 2 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=76.2051Kbps  Delay=+4.92093e+06ns  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=0.374415Kbps  Delay=+1.00156e+09ns  Lost=0
+Flow 4 (10.0.1.3 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=18.9192Kbps  Delay=+1.98211e+07ns  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=24.6531Kbps  Delay=+1.52111e+07ns  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  TxBytes=128  RxBytes=128  Throughput=0.0332102Kbps  Delay=+7.13727e+06ns  Lost=0
+Flow 7 (10.0.1.4 -> 10.0.1.5)  TxBytes=48  RxBytes=48  Throughput=20.7858Kbps  Delay=+1.80412e+07ns  Lost=0
+Flow 8 (10.0.1.1 -> 10.0.1.2)  TxBytes=30  RxBytes=30  Throughput=12.6305Kbps  Delay=+1.85563e+07ns  Lost=0
+Flow 9 (10.0.1.1 -> 10.0.1.4)  TxBytes=30  RxBytes=30  Throughput=36.0588Kbps  Delay=+6.4998e+06ns  Lost=0
+Flow 10 (10.0.1.1 -> 10.0.1.3)  TxBytes=30  RxBytes=30  Throughput=43.2299Kbps  Delay=+5.4216e+06ns  Lost=0
+Flow 11 (10.0.1.5 -> 10.0.1.1)  TxBytes=92200  RxBytes=92200  Throughput=12.2132Kbps  Delay=+3.90843e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  TxBytes=2052444  RxBytes=2051888  Throughput=267.189Kbps  Delay=+2.25368e+10ns  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  TxBytes=48  RxBytes=48  Throughput=31.046Kbps  Delay=+1.20788e+07ns  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  TxBytes=48  RxBytes=48  Throughput=32.722Kbps  Delay=+1.14602e+07ns  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  TxBytes=30  RxBytes=30  Throughput=91.9658Kbps  Delay=+2.5485e+06ns  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=33.6549Kbps  Delay=+1.11425e+07ns  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  TxBytes=93344  RxBytes=93292  Throughput=12.2119Kbps  Delay=+7.7936e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  TxBytes=2052444  RxBytes=2050156  Throughput=267.021Kbps  Delay=+1.84638e+11ns  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  TxBytes=88  RxBytes=88  Throughput=0.058133Kbps  Delay=+1.23777e+07ns  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  TxBytes=48  RxBytes=48  Throughput=32.722Kbps  Delay=+1.14602e+07ns  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  TxBytes=30  RxBytes=30  Throughput=91.9658Kbps  Delay=+2.5485e+06ns  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  TxBytes=96  RxBytes=96  Throughput=9.3423Kbps  Delay=+1.14473e+07ns  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  TxBytes=93240  RxBytes=93136  Throughput=12.1922Kbps  Delay=+9.15521e+10ns  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  TxBytes=48  RxBytes=48  Throughput=7.49994Kbps  Delay=+5.00004e+07ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  TxBytes=2052444  RxBytes=2051888  Throughput=267.189Kbps  Delay=+2.25368e+10ns  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  TxBytes=48  RxBytes=48  Throughput=31.046Kbps  Delay=+1.20788e+07ns  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  TxBytes=48  RxBytes=48  Throughput=32.722Kbps  Delay=+1.14602e+07ns  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  TxBytes=30  RxBytes=30  Throughput=91.9658Kbps  Delay=+2.5485e+06ns  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  TxBytes=48  RxBytes=48  Throughput=33.6549Kbps  Delay=+1.11425e+07ns  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  TxBytes=93344  RxBytes=93292  Throughput=12.2119Kbps  Delay=+7.7936e+09ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  TxBytes=2052444  RxBytes=2050156  Throughput=267.021Kbps  Delay=+1.84638e+11ns  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  TxBytes=88  RxBytes=88  Throughput=0.058133Kbps  Delay=+1.23777e+07ns  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  TxBytes=48  RxBytes=48  Throughput=32.722Kbps  Delay=+1.14602e+07ns  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  TxBytes=30  RxBytes=30  Throughput=91.9658Kbps  Delay=+2.5485e+06ns  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  TxBytes=96  RxBytes=96  Throughput=9.3423Kbps  Delay=+1.14473e+07ns  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  TxBytes=93240  RxBytes=93136  Throughput=12.1922Kbps  Delay=+9.15521e+10ns  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  TxBytes=48  RxBytes=48  Throughput=7.49994Kbps  Delay=+5.00004e+07ns  Lost=0
+Detection result: WORMHOLE DETECTED
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: WORMHOLE DETECTED
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.319Kbps  Goodput=267.021Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.058133Kbps  Goodput=0.058133Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=9.3423Kbps  Goodput=9.3423Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2058Kbps  Goodput=12.1922Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: WORMHOLE DETECTED
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: WORMHOLE DETECTED
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.319Kbps  Goodput=267.021Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.058133Kbps  Goodput=0.058133Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=9.3423Kbps  Goodput=9.3423Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2058Kbps  Goodput=12.1922Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: WORMHOLE DETECTED
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.32Kbps  Goodput=267.022Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=9.3423Kbps  Goodput=9.3423Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2059Kbps  Goodput=12.1923Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.32Kbps  Goodput=267.022Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=9.3423Kbps  Goodput=9.3423Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2059Kbps  Goodput=12.1923Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.32Kbps  Goodput=267.022Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=9.3423Kbps  Goodput=9.3423Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2059Kbps  Goodput=12.1923Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.25Kbps  Goodput=266.284Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=1.97223Kbps  Goodput=1.97223Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.1785Kbps  Goodput=12.1308Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=1.875Kbps  Goodput=1.875Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.32Kbps  Goodput=267.022Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=9.3423Kbps  Goodput=9.3423Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2059Kbps  Goodput=12.1923Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=5
+Flow 2 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0333301Kbps  Goodput=0.0333301Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=4
+Flow 4 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0208327Kbps  Goodput=0.0208327Kbps  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0166651Kbps  Goodput=0.0166651Kbps  Lost=0
+Flow 6 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0166647Kbps  Goodput=0.0166647Kbps  Lost=0
+Flow 7 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0104181Kbps  Goodput=0.0104181Kbps  Lost=0
+Flow 8 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0166437Kbps  Goodput=0.0166437Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=5
+Flow 2 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0333301Kbps  Goodput=0.0333301Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=4
+Flow 4 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0208327Kbps  Goodput=0.0208327Kbps  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0166651Kbps  Goodput=0.0166651Kbps  Lost=0
+Flow 6 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0166647Kbps  Goodput=0.0166647Kbps  Lost=0
+Flow 7 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0104181Kbps  Goodput=0.0104181Kbps  Lost=0
+Flow 8 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0166437Kbps  Goodput=0.0166437Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=5
+Flow 2 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0333301Kbps  Goodput=0.0333301Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=4
+Flow 4 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0208327Kbps  Goodput=0.0208327Kbps  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0166651Kbps  Goodput=0.0166651Kbps  Lost=0
+Flow 6 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0166647Kbps  Goodput=0.0166647Kbps  Lost=0
+Flow 7 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0104181Kbps  Goodput=0.0104181Kbps  Lost=0
+Flow 8 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0166437Kbps  Goodput=0.0166437Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=5
+Flow 2 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0333301Kbps  Goodput=0.0333301Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=4
+Flow 4 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0208327Kbps  Goodput=0.0208327Kbps  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0166651Kbps  Goodput=0.0166651Kbps  Lost=0
+Flow 6 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0166647Kbps  Goodput=0.0166647Kbps  Lost=0
+Flow 7 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0104181Kbps  Goodput=0.0104181Kbps  Lost=0
+Flow 8 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0166437Kbps  Goodput=0.0166437Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=5
+Flow 2 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0333301Kbps  Goodput=0.0333301Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=4
+Flow 4 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0208327Kbps  Goodput=0.0208327Kbps  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0166651Kbps  Goodput=0.0166651Kbps  Lost=0
+Flow 6 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0166647Kbps  Goodput=0.0166647Kbps  Lost=0
+Flow 7 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0104181Kbps  Goodput=0.0104181Kbps  Lost=0
+Flow 8 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0166437Kbps  Goodput=0.0166437Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=5
+Flow 2 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0333301Kbps  Goodput=0.0333301Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=4
+Flow 4 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0208327Kbps  Goodput=0.0208327Kbps  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0166651Kbps  Goodput=0.0166651Kbps  Lost=0
+Flow 6 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0166647Kbps  Goodput=0.0166647Kbps  Lost=0
+Flow 7 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0104181Kbps  Goodput=0.0104181Kbps  Lost=0
+Flow 8 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0166437Kbps  Goodput=0.0166437Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=5
+Flow 2 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0333301Kbps  Goodput=0.0333301Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=4
+Flow 4 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0208327Kbps  Goodput=0.0208327Kbps  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0166651Kbps  Goodput=0.0166651Kbps  Lost=0
+Flow 6 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0166647Kbps  Goodput=0.0166647Kbps  Lost=0
+Flow 7 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0104181Kbps  Goodput=0.0104181Kbps  Lost=0
+Flow 8 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0166437Kbps  Goodput=0.0166437Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=5
+Flow 2 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0333301Kbps  Goodput=0.0333301Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=4
+Flow 4 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0208327Kbps  Goodput=0.0208327Kbps  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0166651Kbps  Goodput=0.0166651Kbps  Lost=0
+Flow 6 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0166647Kbps  Goodput=0.0166647Kbps  Lost=0
+Flow 7 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0104181Kbps  Goodput=0.0104181Kbps  Lost=0
+Flow 8 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0166437Kbps  Goodput=0.0166437Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=5
+Flow 2 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0333301Kbps  Goodput=0.0333301Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.4)  Throughput=0Kbps  Goodput=0Kbps  Lost=4
+Flow 4 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0208327Kbps  Goodput=0.0208327Kbps  Lost=0
+Flow 5 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0166651Kbps  Goodput=0.0166651Kbps  Lost=0
+Flow 6 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0166647Kbps  Goodput=0.0166647Kbps  Lost=0
+Flow 7 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0104181Kbps  Goodput=0.0104181Kbps  Lost=0
+Flow 8 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0166437Kbps  Goodput=0.0166437Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=266.997Kbps  Goodput=266.997Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2159Kbps  Goodput=12.2022Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=266.997Kbps  Goodput=266.997Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2159Kbps  Goodput=12.2022Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=266.997Kbps  Goodput=266.997Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2159Kbps  Goodput=12.2022Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=266.997Kbps  Goodput=266.997Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2159Kbps  Goodput=12.2022Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=266.997Kbps  Goodput=266.997Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2159Kbps  Goodput=12.2022Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=266.997Kbps  Goodput=266.997Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2159Kbps  Goodput=12.2022Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=266.997Kbps  Goodput=266.997Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2159Kbps  Goodput=12.2022Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=266.997Kbps  Goodput=266.997Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2159Kbps  Goodput=12.2022Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=267.261Kbps  Goodput=267.189Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2187Kbps  Goodput=12.2119Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=266.997Kbps  Goodput=266.997Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2159Kbps  Goodput=12.2022Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=266.997Kbps  Goodput=266.997Kbps  Lost=0
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=31.046Kbps  Goodput=31.046Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=32.722Kbps  Goodput=32.722Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=91.9658Kbps  Goodput=91.9658Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=33.6549Kbps  Goodput=33.6549Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.2159Kbps  Goodput=12.2022Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=7.49994Kbps  Goodput=7.49994Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.734Kbps  Goodput=267.406Kbps  Lost=17
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.092202Kbps  Goodput=0.092202Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0440417Kbps  Goodput=0.0440417Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0480657Kbps  Goodput=0.0480657Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=0.13065Kbps  Goodput=0.13065Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.4238Kbps  Goodput=12.4238Kbps  Lost=0
+Flow 7 (10.0.1.4 -> 10.0.1.3)  Throughput=0.0468761Kbps  Goodput=0.0468761Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.964Kbps  Goodput=267.133Kbps  Lost=25
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0777608Kbps  Goodput=0.0777608Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0535392Kbps  Goodput=0.0535392Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0516391Kbps  Goodput=0.0516391Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=0.107102Kbps  Goodput=0.107102Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.5535Kbps  Goodput=12.5399Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0458423Kbps  Goodput=0.0458423Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.964Kbps  Goodput=267.133Kbps  Lost=25
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0777608Kbps  Goodput=0.0777608Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0535392Kbps  Goodput=0.0535392Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0516391Kbps  Goodput=0.0516391Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=0.107102Kbps  Goodput=0.107102Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.5535Kbps  Goodput=12.5399Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0458423Kbps  Goodput=0.0458423Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.734Kbps  Goodput=267.406Kbps  Lost=17
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.092202Kbps  Goodput=0.092202Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0440417Kbps  Goodput=0.0440417Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0480657Kbps  Goodput=0.0480657Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=0.13065Kbps  Goodput=0.13065Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.4238Kbps  Goodput=12.4238Kbps  Lost=0
+Flow 7 (10.0.1.4 -> 10.0.1.3)  Throughput=0.0468761Kbps  Goodput=0.0468761Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.964Kbps  Goodput=267.133Kbps  Lost=25
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0777608Kbps  Goodput=0.0777608Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0535392Kbps  Goodput=0.0535392Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0516391Kbps  Goodput=0.0516391Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=0.107102Kbps  Goodput=0.107102Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.5535Kbps  Goodput=12.5399Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0458423Kbps  Goodput=0.0458423Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.964Kbps  Goodput=267.133Kbps  Lost=25
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0777608Kbps  Goodput=0.0777608Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0535392Kbps  Goodput=0.0535392Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0516391Kbps  Goodput=0.0516391Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=0.107102Kbps  Goodput=0.107102Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.5535Kbps  Goodput=12.5399Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0458423Kbps  Goodput=0.0458423Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.734Kbps  Goodput=267.406Kbps  Lost=17
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.092202Kbps  Goodput=0.092202Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0440417Kbps  Goodput=0.0440417Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0480657Kbps  Goodput=0.0480657Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=0.13065Kbps  Goodput=0.13065Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.4238Kbps  Goodput=12.4238Kbps  Lost=0
+Flow 7 (10.0.1.4 -> 10.0.1.3)  Throughput=0.0468761Kbps  Goodput=0.0468761Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.964Kbps  Goodput=267.133Kbps  Lost=25
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0777608Kbps  Goodput=0.0777608Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0535392Kbps  Goodput=0.0535392Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0516391Kbps  Goodput=0.0516391Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=0.107102Kbps  Goodput=0.107102Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.5535Kbps  Goodput=12.5399Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0458423Kbps  Goodput=0.0458423Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.964Kbps  Goodput=267.133Kbps  Lost=25
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.0777608Kbps  Goodput=0.0777608Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.0535392Kbps  Goodput=0.0535392Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.0516391Kbps  Goodput=0.0516391Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=0.107102Kbps  Goodput=0.107102Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=12.5535Kbps  Goodput=12.5399Kbps  Lost=0
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0458423Kbps  Goodput=0.0458423Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.51Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.325Kbps  Goodput=12.325Kbps  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562403Kbps  Goodput=0.0562403Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.056245Kbps  Goodput=0.056245Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562416Kbps  Goodput=0.0562416Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351604Kbps  Goodput=0.0351604Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.51Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.325Kbps  Goodput=12.325Kbps  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562403Kbps  Goodput=0.0562403Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.056245Kbps  Goodput=0.056245Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562416Kbps  Goodput=0.0562416Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351604Kbps  Goodput=0.0351604Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.51Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.325Kbps  Goodput=12.325Kbps  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562403Kbps  Goodput=0.0562403Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.056245Kbps  Goodput=0.056245Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562416Kbps  Goodput=0.0562416Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351604Kbps  Goodput=0.0351604Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.51Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.325Kbps  Goodput=12.325Kbps  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562403Kbps  Goodput=0.0562403Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.056245Kbps  Goodput=0.056245Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562416Kbps  Goodput=0.0562416Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351604Kbps  Goodput=0.0351604Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.51Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.325Kbps  Goodput=12.325Kbps  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562403Kbps  Goodput=0.0562403Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.056245Kbps  Goodput=0.056245Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562416Kbps  Goodput=0.0562416Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351604Kbps  Goodput=0.0351604Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.51Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.325Kbps  Goodput=12.325Kbps  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562403Kbps  Goodput=0.0562403Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.056245Kbps  Goodput=0.056245Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562416Kbps  Goodput=0.0562416Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351604Kbps  Goodput=0.0351604Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.51Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.325Kbps  Goodput=12.325Kbps  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562403Kbps  Goodput=0.0562403Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.056245Kbps  Goodput=0.056245Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562416Kbps  Goodput=0.0562416Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351604Kbps  Goodput=0.0351604Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.945Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.51Kbps  Goodput=268.51Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.325Kbps  Goodput=12.325Kbps  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562403Kbps  Goodput=0.0562403Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.056245Kbps  Goodput=0.056245Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562416Kbps  Goodput=0.0562416Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351604Kbps  Goodput=0.0351604Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.511Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.511Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.51Kbps  Goodput=268.51Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.325Kbps  Goodput=12.325Kbps  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562403Kbps  Goodput=0.0562403Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.056245Kbps  Goodput=0.056245Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562416Kbps  Goodput=0.0562416Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351604Kbps  Goodput=0.0351604Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.511Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.511Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=2148.04Kbps  Goodput=2148.04Kbps  Lost=16
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=97.9376Kbps  Goodput=97.9376Kbps  Lost=2
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562498Kbps  Goodput=0.0562498Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562462Kbps  Goodput=0.0562462Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562419Kbps  Goodput=0.0562419Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351619Kbps  Goodput=0.0351619Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=2149.23Kbps  Goodput=2149.23Kbps  Lost=19
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=98.3906Kbps  Goodput=98.3906Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562516Kbps  Goodput=0.0562516Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562508Kbps  Goodput=0.0562508Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.035164Kbps  Goodput=0.035164Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=2149.23Kbps  Goodput=2149.23Kbps  Lost=19
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=98.3906Kbps  Goodput=98.3906Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562516Kbps  Goodput=0.0562516Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562508Kbps  Goodput=0.0562508Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.035164Kbps  Goodput=0.035164Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=2148.04Kbps  Goodput=2148.04Kbps  Lost=16
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=97.9376Kbps  Goodput=97.9376Kbps  Lost=2
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562498Kbps  Goodput=0.0562498Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562462Kbps  Goodput=0.0562462Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562419Kbps  Goodput=0.0562419Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351619Kbps  Goodput=0.0351619Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=2149.23Kbps  Goodput=2149.23Kbps  Lost=19
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=98.3906Kbps  Goodput=98.3906Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562516Kbps  Goodput=0.0562516Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562508Kbps  Goodput=0.0562508Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.035164Kbps  Goodput=0.035164Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=2149.23Kbps  Goodput=2149.23Kbps  Lost=19
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=98.3906Kbps  Goodput=98.3906Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562516Kbps  Goodput=0.0562516Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562508Kbps  Goodput=0.0562508Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.035164Kbps  Goodput=0.035164Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.51Kbps  Goodput=268.51Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.325Kbps  Goodput=12.325Kbps  Lost=0
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562403Kbps  Goodput=0.0562403Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.056245Kbps  Goodput=0.056245Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562416Kbps  Goodput=0.0562416Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351604Kbps  Goodput=0.0351604Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.511Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=268.511Kbps  Goodput=268.511Kbps  Lost=6
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=12.3251Kbps  Goodput=12.3251Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562457Kbps  Goodput=0.0562457Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562446Kbps  Goodput=0.0562446Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351603Kbps  Goodput=0.0351603Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=547.406Kbps  Goodput=547.406Kbps  Lost=506
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.331737Kbps  Goodput=0.331737Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.833959Kbps  Goodput=0.833959Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.189254Kbps  Goodput=0.189254Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=0.707144Kbps  Goodput=0.707144Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=27.7471Kbps  Goodput=27.7471Kbps  Lost=109
+Flow 7 (10.0.1.1 -> 10.0.1.2)  Throughput=0.123853Kbps  Goodput=0.123853Kbps  Lost=0
+Flow 8 (10.0.1.4 -> 10.0.1.3)  Throughput=1230.18Kbps  Goodput=1230.18Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=738.488Kbps  Goodput=738.488Kbps  Lost=594
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.288824Kbps  Goodput=0.288824Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.239217Kbps  Goodput=0.239217Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.126717Kbps  Goodput=0.126717Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=1.22678Kbps  Goodput=1.22678Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=39.2856Kbps  Goodput=39.2856Kbps  Lost=18
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0377943Kbps  Goodput=0.0377943Kbps  Lost=0
+Flow 8 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0663041Kbps  Goodput=0.0663041Kbps  Lost=0
+Flow 9 (192.168.1.1 -> 192.168.1.2)  Throughput=0.172355Kbps  Goodput=0.172355Kbps  Lost=0
+Flow 10 (10.0.1.4 -> 10.0.1.3)  Throughput=0.0937455Kbps  Goodput=0.0937455Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=738.488Kbps  Goodput=738.488Kbps  Lost=594
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.288824Kbps  Goodput=0.288824Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.239217Kbps  Goodput=0.239217Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.126717Kbps  Goodput=0.126717Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=1.22678Kbps  Goodput=1.22678Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=39.2856Kbps  Goodput=39.2856Kbps  Lost=18
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0377943Kbps  Goodput=0.0377943Kbps  Lost=0
+Flow 8 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0663041Kbps  Goodput=0.0663041Kbps  Lost=0
+Flow 9 (192.168.1.1 -> 192.168.1.2)  Throughput=0.172355Kbps  Goodput=0.172355Kbps  Lost=0
+Flow 10 (10.0.1.4 -> 10.0.1.3)  Throughput=0.0937455Kbps  Goodput=0.0937455Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=547.406Kbps  Goodput=547.406Kbps  Lost=506
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.331737Kbps  Goodput=0.331737Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.833959Kbps  Goodput=0.833959Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.189254Kbps  Goodput=0.189254Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=0.707144Kbps  Goodput=0.707144Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=27.7471Kbps  Goodput=27.7471Kbps  Lost=109
+Flow 7 (10.0.1.1 -> 10.0.1.2)  Throughput=0.123853Kbps  Goodput=0.123853Kbps  Lost=0
+Flow 8 (10.0.1.4 -> 10.0.1.3)  Throughput=1230.18Kbps  Goodput=1230.18Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=738.488Kbps  Goodput=738.488Kbps  Lost=594
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.288824Kbps  Goodput=0.288824Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.239217Kbps  Goodput=0.239217Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.126717Kbps  Goodput=0.126717Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=1.22678Kbps  Goodput=1.22678Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=39.2856Kbps  Goodput=39.2856Kbps  Lost=18
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0377943Kbps  Goodput=0.0377943Kbps  Lost=0
+Flow 8 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0663041Kbps  Goodput=0.0663041Kbps  Lost=0
+Flow 9 (192.168.1.1 -> 192.168.1.2)  Throughput=0.172355Kbps  Goodput=0.172355Kbps  Lost=0
+Flow 10 (10.0.1.4 -> 10.0.1.3)  Throughput=0.0937455Kbps  Goodput=0.0937455Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=738.488Kbps  Goodput=738.488Kbps  Lost=594
+Flow 2 (10.0.1.3 -> 10.0.1.2)  Throughput=0.288824Kbps  Goodput=0.288824Kbps  Lost=0
+Flow 3 (10.0.1.3 -> 10.0.1.4)  Throughput=0.239217Kbps  Goodput=0.239217Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.3)  Throughput=0.126717Kbps  Goodput=0.126717Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.1)  Throughput=1.22678Kbps  Goodput=1.22678Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=39.2856Kbps  Goodput=39.2856Kbps  Lost=18
+Flow 7 (192.168.1.2 -> 192.168.1.1)  Throughput=0.0377943Kbps  Goodput=0.0377943Kbps  Lost=0
+Flow 8 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0663041Kbps  Goodput=0.0663041Kbps  Lost=0
+Flow 9 (192.168.1.1 -> 192.168.1.2)  Throughput=0.172355Kbps  Goodput=0.172355Kbps  Lost=0
+Flow 10 (10.0.1.4 -> 10.0.1.3)  Throughput=0.0937455Kbps  Goodput=0.0937455Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=2073.6Kbps  Goodput=2073.6Kbps  Lost=16
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=94.4581Kbps  Goodput=94.4581Kbps  Lost=2
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562508Kbps  Goodput=0.0562508Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562418Kbps  Goodput=0.0562418Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562272Kbps  Goodput=0.0562272Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351618Kbps  Goodput=0.0351618Kbps  Lost=0
+Flow 7 (10.0.1.5 -> 10.0.1.1)  Throughput=72.926Kbps  Goodput=72.926Kbps  Lost=0
+Flow 8 (10.0.1.5 -> 10.0.1.4)  Throughput=29.5082Kbps  Goodput=29.5082Kbps  Lost=0
+Flow 9 (10.0.1.3 -> 10.0.1.1)  Throughput=48.328Kbps  Goodput=48.328Kbps  Lost=0
+Flow 10 (10.0.1.3 -> 10.0.1.4)  Throughput=31.1742Kbps  Goodput=31.1742Kbps  Lost=0
+Flow 11 (10.0.1.1 -> 10.0.1.5)  Throughput=21.5508Kbps  Goodput=21.5508Kbps  Lost=0
+Flow 12 (10.0.1.1 -> 10.0.1.3)  Throughput=32.6845Kbps  Goodput=32.6845Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=2045Kbps  Goodput=2045Kbps  Lost=19
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=93.8214Kbps  Goodput=93.8214Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562516Kbps  Goodput=0.0562516Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0736699Kbps  Goodput=0.0736699Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.035164Kbps  Goodput=0.035164Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Flow 7 (10.0.1.5 -> 10.0.1.1)  Throughput=0.836375Kbps  Goodput=0.836375Kbps  Lost=0
+Flow 8 (10.0.1.5 -> 10.0.1.4)  Throughput=0.971946Kbps  Goodput=0.971946Kbps  Lost=0
+Flow 9 (10.0.1.3 -> 10.0.1.1)  Throughput=1.21512Kbps  Goodput=1.21512Kbps  Lost=0
+Flow 10 (10.0.1.3 -> 10.0.1.4)  Throughput=0.726657Kbps  Goodput=0.726657Kbps  Lost=0
+Flow 11 (10.0.1.1 -> 10.0.1.5)  Throughput=0.575593Kbps  Goodput=0.575593Kbps  Lost=0
+Flow 12 (10.0.1.1 -> 10.0.1.3)  Throughput=30.1876Kbps  Goodput=30.1876Kbps  Lost=0
+Flow 13 (10.0.1.3 -> 10.0.1.2)  Throughput=25.1133Kbps  Goodput=25.1133Kbps  Lost=0
+Flow 14 (10.0.1.5 -> 10.0.1.2)  Throughput=1.12335Kbps  Goodput=1.12335Kbps  Lost=0
+Flow 15 (10.0.1.2 -> 10.0.1.3)  Throughput=2.04555Kbps  Goodput=2.04555Kbps  Lost=0
+Flow 16 (192.168.1.1 -> 192.168.1.2)  Throughput=3.03866Kbps  Goodput=3.03866Kbps  Lost=0
+Flow 17 (10.0.1.2 -> 10.0.1.5)  Throughput=1.9726Kbps  Goodput=1.9726Kbps  Lost=0
+Flow 18 (10.0.1.4 -> 10.0.1.5)  Throughput=25.8841Kbps  Goodput=25.8841Kbps  Lost=0
+Flow 19 (10.0.1.4 -> 10.0.1.3)  Throughput=2.69526Kbps  Goodput=2.69526Kbps  Lost=0
+Flow 20 (10.0.1.3 -> 10.0.1.5)  Throughput=32.5297Kbps  Goodput=32.5297Kbps  Lost=0
+Flow 21 (10.0.1.4 -> 10.0.1.2)  Throughput=121.61Kbps  Goodput=121.61Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=2045Kbps  Goodput=2045Kbps  Lost=19
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=93.8214Kbps  Goodput=93.8214Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562516Kbps  Goodput=0.0562516Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0736699Kbps  Goodput=0.0736699Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.035164Kbps  Goodput=0.035164Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Flow 7 (10.0.1.5 -> 10.0.1.1)  Throughput=0.836375Kbps  Goodput=0.836375Kbps  Lost=0
+Flow 8 (10.0.1.5 -> 10.0.1.4)  Throughput=0.971946Kbps  Goodput=0.971946Kbps  Lost=0
+Flow 9 (10.0.1.3 -> 10.0.1.1)  Throughput=1.21512Kbps  Goodput=1.21512Kbps  Lost=0
+Flow 10 (10.0.1.3 -> 10.0.1.4)  Throughput=0.726657Kbps  Goodput=0.726657Kbps  Lost=0
+Flow 11 (10.0.1.1 -> 10.0.1.5)  Throughput=0.575593Kbps  Goodput=0.575593Kbps  Lost=0
+Flow 12 (10.0.1.1 -> 10.0.1.3)  Throughput=30.1876Kbps  Goodput=30.1876Kbps  Lost=0
+Flow 13 (10.0.1.3 -> 10.0.1.2)  Throughput=25.1133Kbps  Goodput=25.1133Kbps  Lost=0
+Flow 14 (10.0.1.5 -> 10.0.1.2)  Throughput=1.12335Kbps  Goodput=1.12335Kbps  Lost=0
+Flow 15 (10.0.1.2 -> 10.0.1.3)  Throughput=2.04555Kbps  Goodput=2.04555Kbps  Lost=0
+Flow 16 (192.168.1.1 -> 192.168.1.2)  Throughput=3.03866Kbps  Goodput=3.03866Kbps  Lost=0
+Flow 17 (10.0.1.2 -> 10.0.1.5)  Throughput=1.9726Kbps  Goodput=1.9726Kbps  Lost=0
+Flow 18 (10.0.1.4 -> 10.0.1.5)  Throughput=25.8841Kbps  Goodput=25.8841Kbps  Lost=0
+Flow 19 (10.0.1.4 -> 10.0.1.3)  Throughput=2.69526Kbps  Goodput=2.69526Kbps  Lost=0
+Flow 20 (10.0.1.3 -> 10.0.1.5)  Throughput=32.5297Kbps  Goodput=32.5297Kbps  Lost=0
+Flow 21 (10.0.1.4 -> 10.0.1.2)  Throughput=121.61Kbps  Goodput=121.61Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole OFF ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=2073.6Kbps  Goodput=2073.6Kbps  Lost=16
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=94.4581Kbps  Goodput=94.4581Kbps  Lost=2
+Flow 3 (10.0.1.4 -> 10.0.1.1)  Throughput=0.0562508Kbps  Goodput=0.0562508Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562418Kbps  Goodput=0.0562418Kbps  Lost=0
+Flow 5 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0562272Kbps  Goodput=0.0562272Kbps  Lost=0
+Flow 6 (10.0.1.1 -> 10.0.1.2)  Throughput=0.0351618Kbps  Goodput=0.0351618Kbps  Lost=0
+Flow 7 (10.0.1.5 -> 10.0.1.1)  Throughput=72.926Kbps  Goodput=72.926Kbps  Lost=0
+Flow 8 (10.0.1.5 -> 10.0.1.4)  Throughput=29.5082Kbps  Goodput=29.5082Kbps  Lost=0
+Flow 9 (10.0.1.3 -> 10.0.1.1)  Throughput=48.328Kbps  Goodput=48.328Kbps  Lost=0
+Flow 10 (10.0.1.3 -> 10.0.1.4)  Throughput=31.1742Kbps  Goodput=31.1742Kbps  Lost=0
+Flow 11 (10.0.1.1 -> 10.0.1.5)  Throughput=21.5508Kbps  Goodput=21.5508Kbps  Lost=0
+Flow 12 (10.0.1.1 -> 10.0.1.3)  Throughput=32.6845Kbps  Goodput=32.6845Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=2045Kbps  Goodput=2045Kbps  Lost=19
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=93.8214Kbps  Goodput=93.8214Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562516Kbps  Goodput=0.0562516Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0736699Kbps  Goodput=0.0736699Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.035164Kbps  Goodput=0.035164Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Flow 7 (10.0.1.5 -> 10.0.1.1)  Throughput=0.836375Kbps  Goodput=0.836375Kbps  Lost=0
+Flow 8 (10.0.1.5 -> 10.0.1.4)  Throughput=0.971946Kbps  Goodput=0.971946Kbps  Lost=0
+Flow 9 (10.0.1.3 -> 10.0.1.1)  Throughput=1.21512Kbps  Goodput=1.21512Kbps  Lost=0
+Flow 10 (10.0.1.3 -> 10.0.1.4)  Throughput=0.726657Kbps  Goodput=0.726657Kbps  Lost=0
+Flow 11 (10.0.1.1 -> 10.0.1.5)  Throughput=0.575593Kbps  Goodput=0.575593Kbps  Lost=0
+Flow 12 (10.0.1.1 -> 10.0.1.3)  Throughput=30.1876Kbps  Goodput=30.1876Kbps  Lost=0
+Flow 13 (10.0.1.3 -> 10.0.1.2)  Throughput=25.1133Kbps  Goodput=25.1133Kbps  Lost=0
+Flow 14 (10.0.1.5 -> 10.0.1.2)  Throughput=1.12335Kbps  Goodput=1.12335Kbps  Lost=0
+Flow 15 (10.0.1.2 -> 10.0.1.3)  Throughput=2.04555Kbps  Goodput=2.04555Kbps  Lost=0
+Flow 16 (192.168.1.1 -> 192.168.1.2)  Throughput=3.03866Kbps  Goodput=3.03866Kbps  Lost=0
+Flow 17 (10.0.1.2 -> 10.0.1.5)  Throughput=1.9726Kbps  Goodput=1.9726Kbps  Lost=0
+Flow 18 (10.0.1.4 -> 10.0.1.5)  Throughput=25.8841Kbps  Goodput=25.8841Kbps  Lost=0
+Flow 19 (10.0.1.4 -> 10.0.1.3)  Throughput=2.69526Kbps  Goodput=2.69526Kbps  Lost=0
+Flow 20 (10.0.1.3 -> 10.0.1.5)  Throughput=32.5297Kbps  Goodput=32.5297Kbps  Lost=0
+Flow 21 (10.0.1.4 -> 10.0.1.2)  Throughput=121.61Kbps  Goodput=121.61Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+
+=== Run: Wormhole ON ===
+Flow 1 (10.0.1.1 -> 10.0.1.4)  Throughput=2045Kbps  Goodput=2045Kbps  Lost=19
+Flow 2 (10.0.1.4 -> 10.0.1.1)  Throughput=93.8214Kbps  Goodput=93.8214Kbps  Lost=0
+Flow 3 (10.0.1.2 -> 10.0.1.1)  Throughput=0.0562516Kbps  Goodput=0.0562516Kbps  Lost=0
+Flow 4 (10.0.1.2 -> 10.0.1.4)  Throughput=0.0736699Kbps  Goodput=0.0736699Kbps  Lost=0
+Flow 5 (10.0.1.1 -> 10.0.1.2)  Throughput=0.035164Kbps  Goodput=0.035164Kbps  Lost=0
+Flow 6 (10.0.1.4 -> 10.0.1.1)  Throughput=0Kbps  Goodput=0Kbps  Lost=6
+Flow 7 (10.0.1.5 -> 10.0.1.1)  Throughput=0.836375Kbps  Goodput=0.836375Kbps  Lost=0
+Flow 8 (10.0.1.5 -> 10.0.1.4)  Throughput=0.971946Kbps  Goodput=0.971946Kbps  Lost=0
+Flow 9 (10.0.1.3 -> 10.0.1.1)  Throughput=1.21512Kbps  Goodput=1.21512Kbps  Lost=0
+Flow 10 (10.0.1.3 -> 10.0.1.4)  Throughput=0.726657Kbps  Goodput=0.726657Kbps  Lost=0
+Flow 11 (10.0.1.1 -> 10.0.1.5)  Throughput=0.575593Kbps  Goodput=0.575593Kbps  Lost=0
+Flow 12 (10.0.1.1 -> 10.0.1.3)  Throughput=30.1876Kbps  Goodput=30.1876Kbps  Lost=0
+Flow 13 (10.0.1.3 -> 10.0.1.2)  Throughput=25.1133Kbps  Goodput=25.1133Kbps  Lost=0
+Flow 14 (10.0.1.5 -> 10.0.1.2)  Throughput=1.12335Kbps  Goodput=1.12335Kbps  Lost=0
+Flow 15 (10.0.1.2 -> 10.0.1.3)  Throughput=2.04555Kbps  Goodput=2.04555Kbps  Lost=0
+Flow 16 (192.168.1.1 -> 192.168.1.2)  Throughput=3.03866Kbps  Goodput=3.03866Kbps  Lost=0
+Flow 17 (10.0.1.2 -> 10.0.1.5)  Throughput=1.9726Kbps  Goodput=1.9726Kbps  Lost=0
+Flow 18 (10.0.1.4 -> 10.0.1.5)  Throughput=25.8841Kbps  Goodput=25.8841Kbps  Lost=0
+Flow 19 (10.0.1.4 -> 10.0.1.3)  Throughput=2.69526Kbps  Goodput=2.69526Kbps  Lost=0
+Flow 20 (10.0.1.3 -> 10.0.1.5)  Throughput=32.5297Kbps  Goodput=32.5297Kbps  Lost=0
+Flow 21 (10.0.1.4 -> 10.0.1.2)  Throughput=121.61Kbps  Goodput=121.61Kbps  Lost=0
+Detection: AODV-layer per-hop RTT  (adaptive: mean+2*stddev, win=10)  see rtt_aodv_node0.csv
+

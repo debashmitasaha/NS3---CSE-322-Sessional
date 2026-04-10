@@ -1,0 +1,18 @@
+[AODV Node 0]  t=5.0252  A(RTT/hop)=4.26609ms  E(RTT/hop)=4.26609ms  mu(fixed2.5)=2.5ms  |A-E|=0ms  localStd=0ms  score=0/3  [calibrating]
+[AODV Node 0]  t=5.2896  A(RTT/hop)=8.23329ms  E(RTT/hop)=6.24969ms  mu(fixed2.5)=3.9672ms  |A-E|=1.9836ms  localStd=1.9836ms  score=0/3  [normal]
+[AODV Node 0]  t=5.71471  A(RTT/hop)=11.6092ms  E(RTT/hop)=8.03619ms  mu(fixed2.5)=6.00209ms  |A-E|=3.573ms  localStd=3.00105ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 3 is destination, calling SendReply, EnableWrmAttack=1
+[DEBUG SendReply] Node 3 EnableWrmAttack=true, scheduling RREP with delay 50ms
+[AODV Node 0]  t=7.99418  A(RTT/hop)=8.8303ms  E(RTT/hop)=8.23472ms  mu(fixed2.5)=5.24326ms  |A-E|=0.595583ms  localStd=2.62163ms  score=0/3  [normal]
+[DEBUG RecvRequest] Node 3 is destination, calling SendReply, EnableWrmAttack=1
+[DEBUG SendReply] Node 3 EnableWrmAttack=true, scheduling RREP with delay 50ms
+
+=== 802.11 Base-Paper Run Summary ===
+Nodes=20 Flows=6 PktPerSec=60 Speed=5 Mobility=OFF Area=1250x1250m TxPower=20dBm
+Throughput: 319.354 Kbps
+Avg Delay : 11.686313 ms
+PDR       : 94.590134 %
+Drop Ratio: 5.354851 %
+Energy    : 332.526 J
+Detected  : no
+Command 'build/scratch/ns3.45-newWormhole_basepaper-default --EnableWormhole=true --AdaptiveMu=false --nNodes=20 --nFlows=6 --pktPerSec=60 --speed=5 --simTime=20 --mobility=false --coverageSide=1250 --txPowerDbm=20 --enableFlowMonitor=true --enableEnergyModel=true --outputPrefix=basepaper_results_by_node/node_20/80211/raw/run_coverageSide_1250 --enableDebugArtifacts=false' died with <Signals.SIGSEGV: 11>.
